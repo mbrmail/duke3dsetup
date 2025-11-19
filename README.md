@@ -1,85 +1,87 @@
 # Duke Nukem 3D Setup Program
 
-## Описание
+[🇷🇺 Русская версия](README_RU.md)
 
-Редкие исходники программы настройки (SETUP) для игры **Duke Nukem 3D** под операционную систему DOS. Разработана Марком Дохтерманном (Mark Dochtermann) для Apogee Software Ltd. и 3D Realms Entertainment.
+## Description
 
-## Авторские права
+Rare source code of the setup program (SETUP) for **Duke Nukem 3D** under DOS operating system. Developed by Mark Dochtermann for Apogee Software Ltd. and 3D Realms Entertainment.
+
+## Copyright
 - © 1995 Apogee Software Ltd.
 - © 1995 3D Realms Entertainment
 
-## Скриншот интерфейса
+## Screenshot
 
 ![Duke Nukem 3D Setup Interface](./images/setup-screenshot.png)
 
-*Текстовый интерфейс программы настройки с меню выбора звуковой карты, разрешения экрана и управления*
+*Text-based interface of the setup program with menu for sound card selection, screen resolution, and controls configuration*
 
-## История разработки и заметки
+## Development History and Notes
 
-### Назначение
-Программа Setup предназначена для использования во всех будущих играх Apogee и 3D Realms, включая игры на движках Build и Polytex. Единственной игрой, которая не использует эту программу, является XenoPhage (по требованию разработчика).
+### Purpose
+The Setup program was intended for use in all future Apogee and 3D Realms games, including games using Build and Polytex engines. The only game that didn't use this program was XenoPhage (at the developer's request).
 
-### Структура дистрибутива
-- **SETUP/** - Исходный код основной программы настройки
-- **LAUNCH/** - Программа запуска для выполнения setup
-- **TEST/** - Тестовая программа с примером использования конфигурации
-- **MACT/** - Портативная библиотека MACT от Apogee DIPS
+### Distribution Structure
+- **SETUP/** - Source code of the main setup program
+- **LAUNCH/** - Launcher program for executing setup
+- **TEST/** - Test program with configuration usage examples
+- **MACT/** - Portable MACT library from Apogee DIPS
 
-### Ключевые файлы
-- **COMMON.H** - основные настройки программы (название игры и т.д.)
-- **GAMEDEFS.H, FUNCTION.C, FUNCTION.H** - файлы для интеграции в игру
-- **FUNCTION.INI и DEFAULTS.INI** - конфигурационные файлы, преобразуемые MAKEHEAD
+### Key Files
+- **COMMON.H** - Main program settings (game name, etc.)
+- **GAMEDEFS.H, FUNCTION.C, FUNCTION.H** - Files for game integration
+- **FUNCTION.INI and DEFAULTS.INI** - Configuration files processed by MAKEHEAD
 
-## Компиляция и использование
+## Compilation and Usage
 
-### Требования к компиляции
-- Программа поддерживает как защищенный режим, так и реальный режим DOS
-- Режим компиляции задается в makefile через `compiler_type`
-- Реальный режим рекомендуется для shareware-версий (уменьшение размера с 500КБ до 60КБ)
+### Compilation Requirements
+- Program supports both protected mode and real mode DOS
+- Compilation mode set in makefile via `compiler_type`
+- Real mode recommended for shareware versions (reduces size from 500KB to 60KB)
 
-### Процесс сборки
-1. Запустите MAKEHEAD при изменении FUNCTION.INI и DEFAULTS.INI
-2. Скомпилируйте основную программу SETUP
-3. Интегрируйте GAMEDEFS.H, FUNCTION.C и FUNCTION.H в свою игру
+### Build Process
+1. Run MAKEHEAD when modifying FUNCTION.INI and DEFAULTS.INI
+2. Compile the main SETUP program
+3. Integrate GAMEDEFS.H, FUNCTION.C and FUNCTION.H into your game
 
-## Особенности реализации
+## Implementation Features
 
-### Текущая поддержка
-- Оптимизирована для игр на движке BUILD
-- Поддержка сетевых решений через COMMIT.DAT
-- Модульная архитектура для легкой адаптации
+### Current Support
+- Optimized for BUILD engine games
+- Network solutions support via COMMIT.DAT
+- Modular architecture for easy adaptation
 
-### Сетевые возможности
-Программа генерирует файл **COMMIT.DAT** для драйверов:
-- SERIAL (последовательный порт)
-- MODEM (модемное соединение) 
-- IPX (сетевая игра)
-- LANTASTIC (сетевая игра)
+### Network Capabilities
+The program generates **COMMIT.DAT** file for drivers:
+- SERIAL (serial port)
+- MODEM (modem connection)
+- IPX (network play)
+- LANTASTIC (network play)
 
-Для использования альтернативных сетевых решений рекомендуется парсить COMMIT.DAT или связаться с автором.
+For alternative network solutions, it's recommended to parse COMMIT.DAT or contact the author.
 
-## История версий
+## Version History
 
-### Версия 1.0
-- **22.05.1995** - Первая полная сборка setup и утилит
-- **22.07.1995** - Исправление первоначальных ошибок
-- **03.08.1995** - История версий перенесена в README.TXT
+### Version 1.0
+- **05/22/1995** - First complete build of setup and utilities
+- **07/22/1995** - Initial bug fixes
+- **08/03/1995** - Version history moved to README.TXT
 
-## Контактная информация
+## Contact Information
 
 **Mark Dochtermann**  
 Programming Director  
 Apogee Software  
 
-- Телефон: (214) 271-1365 доб. 210
+- Phone: (214) 271-1365 ext. 210
 - Email: paradigm@metronet.com
-- Email: mark.dochtermann@swcbbs.com  
+- Email: mark.dochtermann@swcbbs.com
 - Compuserve: 76746,3357
 
-## Лицензирование
+## Licensing
 
-Сетевой драйвер (SERIAL/MODEM/IPX/LANTASTIC) доступен по запросу. Для коммерческого использования требуется согласование с Apogee Software.
+The network driver (SERIAL/MODEM/IPX/LANTASTIC) is available upon request. Commercial use requires coordination with Apogee Software.
 
 ---
 
-*Примечание: Данная программа является важным инструментом конфигурации для классических игр Apogee/3D Realms и представляет историческую ценность как пример разработки для DOS-платформы.*
+*Note: This program is an important configuration tool for classic Apogee/3D Realms games and represents historical value as an example of DOS platform development.*
