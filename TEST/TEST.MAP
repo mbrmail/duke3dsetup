@@ -1,0 +1,2511 @@
+WATCOM Linker Version 10.0
+Copyright by WATCOM International Corp. 1985, 1994. All rights reserved.
+Created on:       95/10/19 16:11:57
+Executable Image: test.exe
+creating a Rational Systems executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+DGROUP                          0003:00000000        00033bf0
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+BEGTEXT                CODE                          0001:00000000   00000010
+_TEXT                  CODE                          0001:00000010   00026626
+gf1init11_DATA         FAR_DATA                      0001:00026636   00000000
+gf1mem11_DATA          FAR_DATA                      0001:00026636   00000000
+gf1patch11_DATA        FAR_DATA                      0001:00026636   00000000
+gf1note11_DATA         FAR_DATA                      0001:00026636   00000000
+digital11_DATA         FAR_DATA                      0001:00026636   00000000
+os11_DATA              FAR_DATA                      0001:00026636   00000000
+gf1wisr11_DATA         FAR_DATA                      0001:00026636   00000000
+gf1isr11_DATA          FAR_DATA                      0001:00026636   00000000
+gf1detct11_DATA        FAR_DATA                      0001:00026636   00000000
+gf1dram11_DATA         FAR_DATA                      0001:00026636   00000000
+gf1dma11_DATA          FAR_DATA                      0001:00026636   00000000
+gf1wave11_DATA         FAR_DATA                      0001:00026636   00000000
+timer11_DATA           FAR_DATA                      0001:00026636   00000000
+gf1voice11_DATA        FAR_DATA                      0001:00026636   00000000
+gf1addr11_DATA         FAR_DATA                      0001:00026636   00000000
+divisor11_DATA         FAR_DATA                      0001:00026636   00000000
+TEXT                                                 0002:00000000   000004ba
+_NULL                  BEGDATA        DGROUP         0003:00000000   00000004
+_AFTERNULL             BEGDATA        DGROUP         0003:00000004   00000000
+CONST                  DATA           DGROUP         0003:00000004   00003148
+CONST2                 DATA           DGROUP         0003:0000314c   0000018c
+_DATA                  DATA           DGROUP         0003:000032d8   00008dbc
+TIB                    DATA           DGROUP         0003:0000c094   00000000
+TI                     DATA           DGROUP         0003:0000c094   00000000
+TIE                    DATA           DGROUP         0003:0000c094   00000000
+XIB                    DATA           DGROUP         0003:0000c094   00000000
+XI                     DATA           DGROUP         0003:0000c094   00000030
+XIE                    DATA           DGROUP         0003:0000c0c4   00000000
+YIB                    DATA           DGROUP         0003:0000c0c4   00000000
+YI                     DATA           DGROUP         0003:0000c0c4   0000000c
+YIE                    DATA           DGROUP         0003:0000c0d0   00000000
+DATA                   DATA           DGROUP         0003:0000c0d0   00000000
+_GF1INITS              DATA           DGROUP         0003:0000c0d0   00000000
+_GF1INIT               DATA           DGROUP         0003:0000c0d0   00000024
+_GF1INITE              DATA           DGROUP         0003:0000c0f4   00000000
+_BSS                   BSS            DGROUP         0003:0000c100   000202f0
+STACK                  STACK          DGROUP         0003:0002c3f0   00007800
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: .\obj\test.obj(D:\SOURCE\SETUP\TEST\test.c)
+0001:00000010  ShutDown_
+0001:00000024+ SetupGameButtons_
+0001:000002dc+ GetTime_
+0001:000002f0+ CenterCenter_
+0001:00000300+ UpperLeft_
+0001:00000310+ LowerRight_
+0001:00000320  main_
+Module: .\obj\config.obj(D:\SOURCE\SETUP\TEST\config.c)
+0003:0000c114+ _ScreenHeight
+0003:0000c118+ _ScreenWidth
+0003:0000c11c  _BlasterConfig
+0003:0000c138  _FXVolume
+0003:0000c13c  _MusicVolume
+0003:0000c140  _MixRate
+0003:0000c144+ _ScreenMode
+0003:0000c148  _MidiPort
+0003:0000c14c  _ControllerType
+0003:0000c150  _NumVoices
+0003:0000c154  _NumChannels
+0003:000032d8  _gamefunctions
+0001:000004a0  CONFIG_GetSetupFilename_
+0001:00000738+ CONFIG_FunctionNameToNum_
+0001:00000770* CONFIG_FunctionNumToName_
+0001:00000780+ CONFIG_SetMouseDefaults_
+0001:000007cc+ CONFIG_SetJoystickDefaults_
+0001:00000820+ CONFIG_SetDefaultKeys_
+0001:00000888* CONFIG_SetDefaults_
+0001:000008d8+ CONFIG_ReadKeys_
+0001:000009c0+ CONFIG_ReadButtons_
+0001:00000b48  CONFIG_ReadSetup_
+0001:00000dd0  CONFIG_WriteSetup_
+0003:0000c158  _NumBits
+0003:0000c15c  _ReverseStereo
+0003:0000c160  _MusicDevice
+0003:0000c164  _FXDevice
+Module: .\obj\sounds.obj(D:\SOURCE\SETUP\TEST\sounds.c)
+0001:00000e60+ TestCallBack_
+0001:00000e64  SoundStartup_
+0001:00000f44  SoundShutdown_
+0001:00000f6c  MusicStartup_
+0001:00000fb4  MusicShutdown_
+0001:00000fdc  USRHOOKS_GetMem_
+0001:00001000  USRHOOKS_FreeMem_
+Module: ..\mact\mact386.lib(P:\LIBMACT\keyboard.c)
+0003:0000c270  _KB_KeyDown
+0001:00001010* KB_KeyEvent_
+0001:00001290  KB_KeyWaiting_
+0001:000012a4  KB_Getch_
+0001:000012e4* KB_Addch_
+0001:00001310* KB_TurnKeypadOn_
+0001:0000131c* KB_TurnKeypadOff_
+0001:00001328* KB_KeypadActive_
+0001:00001330  KB_FlushKeyboardQueue_
+0001:00001344  KB_ClearKeysDown_
+0001:00001364* KB_ScanCodeToString_
+0001:00001380  KB_StringToScanCode_
+0001:000013c0  KB_Startup_
+0001:00001448  KB_Shutdown_
+0003:0000c304+ _KB_LastScan
+Module: ..\mact\mact386.lib(P:\LIBMACT\control.c)
+0003:0000c4c8+ _CONTROL_JoysPresent
+0003:00003a84+ _CONTROL_GamePadPresent
+0003:00003a88+ _CONTROL_MouseEnabled
+0003:00003a8c+ _CONTROL_ExternalEnabled
+0003:00003a90  _CONTROL_JoystickEnabled
+0003:00003a94  _CONTROL_JoystickPort
+0001:000014c0+ CONTROL_GetMouseDelta_
+0001:00001520  CONTROL_GetMouseSensitivity_
+0001:0000152c  CONTROL_SetMouseSensitivity_
+0001:00001538* CONTROL_GetMouseButtons_
+0001:00001540* CONTROL_StartMouse_
+0001:00001548+ CONTROL_GetJoyAbs_
+0001:000015d8+ CONTROL_GetJoyDelta_
+0001:00001710+ CONTROL_JoyButtons_
+0001:00001744+ CONTROL_SetJoyScale_
+0001:00001804+ CONTROL_SetupJoy_
+0001:000018ec  CONTROL_CenterJoystick_
+0001:00001b40+ CONTROL_StartJoy_
+0001:00001bc0* CONTROL_ShutJoy_
+0001:00001bd4+ CONTROL_ExternalStartup_
+0001:00001c64+ CONTROL_ExternalSetup_
+0001:00001cac* CONTROL_PollExternalButtons_
+0001:00001ce8* CONTROL_PollExternalMovement_
+0001:00001d40+ CONTROL_CheckRange_
+0001:00001d5c+ CONTROL_SetFlag_
+0001:00001dc8+ CONTROL_KeyboardFunctionPressed_
+0001:00001e20* CONTROL_ClearKeyboardFunction_
+0001:00001e58  CONTROL_DefineFlag_
+0001:00001e88* CONTROL_FlagActive_
+0001:00001ea4  CONTROL_MapKey_
+0001:00001ebc  CONTROL_MapButton_
+0001:00001ef4* CONTROL_ClearFlags_
+0001:00001f10  CONTROL_ClearAssignments_
+0001:00001f40+ CONTROL_GetDeviceButtons_
+0001:0000207c+ CONTROL_ButtonFunctionPressed_
+0001:000020cc+ CONTROL_GetDeviceMovement_
+0001:000020cc  CONTROL_GetMovementInput_
+0001:00002224+ CONTROL_GetUserInput_
+0001:0000241c* CONTROL_ClearUserInput_
+0001:00002460* CONTROL_ClearButton_
+0001:000024b8  CONTROL_GetButtonInput_
+0001:000025ac* CONTROL_WaitRelease_
+0001:000025d0* CONTROL_Ack_
+0001:00002654  CONTROL_Startup_
+0001:00002808* CONTROL_Shutdown_
+0003:0000c4f0  _CONTROL_ButtonHeldState1
+0003:0000c4f4  _CONTROL_ButtonHeldState2
+0003:0000c4f8+ _CONTROL_MousePresent
+0003:0000c4fc  _CONTROL_ButtonState1
+0003:0000c500  _CONTROL_ButtonState2
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(printf)
+0001:00002838  printf_
+Module: ..\mact\mact386.lib(P:\LIBMACT\file_lib.c)
+0001:00002860+ SafeOpen_
+0001:00002900  SafeOpenWrite_
+0001:00002940+ SafeOpenRead_
+0001:0000297c+ SafeOpenAppend_
+0001:000029ec  SafeFileExists_
+0001:00002a00* SafeFileLength_
+0001:00002a08+ SafeRead_
+0001:00002a78  SafeWrite_
+0001:00002ae8  LoadFile_
+0001:00002b1c* SaveFile_
+0001:00002b3c* GetPathFromEnvironment_
+0001:00002c00* DefaultExtension_
+0001:00002c58* DefaultPath_
+0001:00002cd8* ExtractFileBase_
+0001:00002d50* GetExtension_
+0001:00002dac* SetExtension_
+0001:00002e04+ GetPath_
+0001:00002e54* ChangeDirectory_
+0001:00002ee4+ ChangeDrive_
+0001:00002f68  SafeClose_
+0001:00002fa4* SoftwareError_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\music.c)
+0003:00003af4+ _MUSIC_SoundDevice
+0003:00003af8  _MUSIC_ErrorCode
+0001:00003064  MUSIC_ErrorString_
+0001:0000315c  MUSIC_Init_
+0001:00003244  MUSIC_Shutdown_
+0001:000032cc  MUSIC_SetVolume_
+0001:000032ec* MUSIC_SetMidiChannelVolume_
+0001:000032f4* MUSIC_ResetMidiChannelVolumes_
+0001:000032fc* MUSIC_GetVolume_
+0001:0000330c* MUSIC_SetLoopFlag_
+0001:00003314* MUSIC_SongPlaying_
+0001:0000331c* MUSIC_Continue_
+0001:00003324* MUSIC_Pause_
+0001:0000332c* MUSIC_StopSong_
+0001:00003390  MUSIC_PlaySong_
+0001:000033dc* MUSIC_GetPosition_
+0001:000033e4* MUSIC_SetPosition_
+0001:000033ec+ MUSIC_InitAWE32_
+0001:00003470+ MUSIC_InitFM_
+0001:0000352c+ MUSIC_InitMidi_
+0001:00003624+ MUSIC_InitGUS_
+0001:000036f4* MUSIC_FadeVolume_
+0001:000037e4* MUSIC_FadeActive_
+0001:000037f4* MUSIC_StopFade_
+0001:00003814* MUSIC_RerouteMidiChannel_
+0001:0000381c* MUSIC_RegisterTimbreBank_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\fx_man.c)
+0001:00003888  FX_ErrorString_
+0001:000039b0* FX_SetupCard_
+0001:00003bc4* FX_GetBlasterSettings_
+0001:00003c2c  FX_SetupSoundBlaster_
+0001:00003d00  FX_Init_
+0001:00003e54  FX_Shutdown_
+0001:00003eec  FX_SetCallBack_
+0001:00003f74  FX_SetVolume_
+0001:00004000* FX_GetVolume_
+0001:0000406c  FX_SetReverseStereo_
+0001:000040c0  FX_GetReverseStereo_
+0001:00004108* FX_SetReverb_
+0001:00004154* FX_SetFastReverb_
+0001:000041a4* FX_VoiceAvailable_
+0001:00004210* FX_SetPan_
+0001:000042b0* FX_SetPitch_
+0001:00004344* FX_SetFrequency_
+0001:000043bc  FX_PlayVOC_
+0001:000044c0* FX_PlayLoopedVOC_
+0001:000045a0* FX_PlayWAV_
+0001:000046a4* FX_PlayLoopedWAV_
+0001:00004784* FX_PlayVOC3D_
+0001:000048b0* FX_PlayWAV3D_
+0001:000049dc* FX_PlayRaw_
+0001:00004abc* FX_PlayLoopedRaw_
+0001:00004ba8* FX_Pan3D_
+0001:00004c58* FX_SoundActive_
+0001:00004cbc* FX_SoundsPlaying_
+0001:00004d08* FX_StopSound_
+0001:00004dec* FX_StopAllSounds_
+0001:00004e78* FX_StartDemandFeedPlayback_
+0001:00004efc* FX_StartRecording_
+0001:00004f40* FX_StopRecord_
+0003:00003b00+ _FX_SoundDevice
+0003:00003b04+ _FX_ErrorCode
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(cstrt386)
+0001:00000003* ___begtext
+0003:00000000* __nullarea
+0003:0000c094* __start_TI
+0003:0000c094* __end_TI
+0003:00003b08* __GDAptr
+0003:00003b0c* __D16Infoseg
+0003:00003b0e* __x386_zero_base_selector
+0001:00004f58  _cstart_
+0001:000051e7  __exit_
+0001:000051e9  __do_exit_with_msg__
+0001:00005224  __GETDS
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(find386)
+0001:00005230  _dos_findfirst_
+0001:0000524d  _dos_findnext_
+0001:00005269* _dos_findclose_
+Module: ..\mact\mact386.lib(P:\LIBMACT\util_lib.c)
+0001:000052c4  Error_
+0001:00005318  CheckParm_
+0001:000053a4+ ParseHex_
+0001:00005414* ParseNum_
+0001:00005448* MotoShort_
+0001:00005460* IntelShort_
+0001:00005464* MotoLong_
+0001:000054b0* IntelLong_
+0001:000054b4* HeapSort_
+0001:000055e4  SafeMalloc_
+0001:00005608* SafeRealloc_
+0001:0000562c  SafeFree_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(argcv386)
+0003:00003b14  __argc
+0003:00003b18  __argv
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(stricmp)
+0001:0000564a  stricmp_
+0001:0000564a* _stricmp_
+0001:0000564a  strcmpi_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(iob)
+0003:00003b1c  ___iob
+0003:00003d24* ___tmpfnext
+0003:00003d25  __fmode
+0003:0000c57c  ___ClosedStreams
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(clockxib)
+0001:00005684  clock_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fflush)
+0001:00005689  fflush_
+Module: ..\mact\mact386.lib(P:\LIBMACT\scriplib.c)
+0001:000056a0+ SCRIPT_New_
+0001:00005708* SCRIPT_Delete_
+0001:00005730+ SCRIPT_Init_
+0001:000057d0+ SCRIPT_FreeSection_
+0001:00005834  SCRIPT_Free_
+0001:0000591c+ SCRIPT_Parse_
+0001:00005978  SCRIPT_Load_
+0001:000059b8* SafeWriteString_
+0001:000059d8  SCRIPT_Save_
+0001:00005acc* SCRIPT_AddLine_
+0001:00005af0+ SCRIPT_SectionExists_
+0001:00005b44+ SCRIPT_AddSection_
+0001:00005b44* SCRIPT_PutSection_
+0001:00005c54* SCRIPT_EntryExists_
+0001:00005c88+ SCRIPT_AddEntry_
+0001:00005c88* SCRIPT_PutRaw_
+0001:00005e1c+ SCRIPT_DecodeToken_
+0001:00005fa4+ SCRIPT_NumberSections_
+0001:00005fe8* SCRIPT_Section_
+0001:00006058  SCRIPT_NumberEntries_
+0001:0000609c  SCRIPT_Entry_
+0001:00006108+ SCRIPT_GetRaw_
+0001:00006168  SCRIPT_GetString_
+0001:000061e4  SCRIPT_GetDoubleString_
+0001:000062f0  SCRIPT_GetNumber_
+0001:00006338* SCRIPT_GetDouble_
+0001:0000635c+ SCRIPT_PutComment_
+0001:00006400* SCRIPT_PutEOL_
+0001:00006410* SCRIPT_PutMultiComment_
+0001:00006464* SCRIPT_PutString_
+0001:00006490* SCRIPT_PutDoubleString_
+0001:000064c8  SCRIPT_PutNumber_
+0001:00006524* SCRIPT_PutDouble_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(set386)
+0001:00006580  memset_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(sprintf)
+0001:000065ab  sprintf_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(nmalloc)
+0001:000065db  _nmalloc_
+0001:000065db  malloc_
+0003:00003d34  ___nheapbeg
+0003:00003d38  ___MiniHeapRover
+0003:00003d3c  ___LargestSizeB4MiniHeapRover
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(nfree)
+0001:000066be  _nfree_
+0001:000066be  free_
+Module: ..\mact\mact386.lib(P:\LIBMACT\vidmsdos.c)
+0001:00006720* VID_Init_
+0001:000067c4* VID_Shutdown_
+0001:000067e8* VID_GetBuffer_
+0001:000067ec* VID_Update_
+0001:00006810* VID_UpdateScreen_
+0001:00006838* VID_NormalizePalette_
+0001:0000686c* VID_GetPalette_
+0001:000068ac* VID_SetPalette_
+0001:000068ec* VID_ClearViewBuffer_
+0001:00006908  ServiceEvents_
+0001:0000690c* MOUSE_GetPosition_
+0001:00006948  MOUSE_GetDelta_
+0001:00006984  MOUSE_GetButtons_
+0001:000069b0  MOUSE_Init_
+0003:0001bfd0+ _vid_flushall
+0003:0001bfd4+ _vid
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(d_getvec)
+0001:000069e5  _dos_getvect_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(d_setvec)
+0001:00006a19  _dos_setvect_
+Module: ..\mact\mact386.lib(joystick.ASM)
+0003:00003d40  _Joy_xb
+0003:00003d42  _Joy_xs
+0003:00003d41  _Joy_yb
+0003:00003d43  _Joy_ys
+0003:00003d46  _Joy_y
+0003:00003d44  _Joy_x
+0001:00006a44  JoyStick_Vals_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(atol)
+0001:00006aa7  atol_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(int386)
+0001:00006afe  int386_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fprtf)
+0001:00006b2a  __fprtf_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(open)
+0001:00006baf  open_
+0001:00006bd3  sopen_
+0001:00006d98* __set_binary_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(errno)
+0001:00006dfd  __get_errno_ptr_
+0001:00006e03  __get_doserrno_ptr_
+0003:0001bff8+ __doserrno
+0003:0001bffc+ _errno
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strerror)
+0001:00006e09  strerror_
+0003:00003d48* _sys_nerr
+0003:00003d4c+ _sys_errlist
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(accss)
+0001:00006e20  access_
+0001:00006e20* _access_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(filelen)
+0001:00006e5b  filelength_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(read)
+0001:00006e98  read_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(write)
+0001:00006fab  write_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(getenv)
+0001:0000717c  getenv_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(toupper)
+0001:000071d6  toupper_
+0001:000071d6* _toupper_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(chdir)
+0001:000071e4  chdir_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(drive386)
+0001:00007204  _dos_getdrive_
+0001:00007218  _dos_setdrive_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(close)
+0001:0000722c  close_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(vsprintf)
+0001:00007244  vsprintf_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\blaster.c)
+0003:0001c010+ _BLASTER_SoundPlaying
+0003:0001c014+ _BLASTER_CallBack
+0003:0001c01c+ _BLASTER_SoundRecording
+0003:0001c034  _BLASTER_DMAChannel
+0003:00003d8c  _BLASTER_Config
+0001:00007260+ _BLASTER_Interrupts
+0001:000072a0+ _BLASTER_SampleSize
+0001:000072b0+ _BLASTER_CardConfig
+0001:00007390  BLASTER_ErrorString_
+0001:0000743c+ BLASTER_EnableInterrupt_
+0001:0000748c+ BLASTER_DisableInterrupt_
+0001:00007504+ BLASTER_ServiceInterrupt_
+0001:0000765c+ BLASTER_ReadDSP_
+0001:000076a8+ BLASTER_ResetDSP_
+0001:00007708+ BLASTER_GetDSPVersion_
+0001:00007744* BLASTER_SpeakerOn_
+0001:0000774c* BLASTER_SpeakerOff_
+0001:00007754+ BLASTER_WriteDSP_
+0001:0000778c+ BLASTER_SetPlaybackRate_
+0001:000078bc  BLASTER_GetPlaybackRate_
+0001:000078c4  BLASTER_SetMixMode_
+0001:00007958  BLASTER_StopPlayback_
+0001:000079b8+ BLASTER_SetupDMABuffer_
+0001:00007a3c  BLASTER_GetCurrentPos_
+0001:00007ab0+ BLASTER_DSP1xx_BeginPlayback_
+0001:00007af0+ BLASTER_DSP2xx_BeginPlayback_
+0001:00007b74+ BLASTER_DSP4xx_BeginPlayback_
+0001:00007c14  BLASTER_BeginBufferedPlayback_
+0001:00007cb0+ BLASTER_DSP4xx_BeginRecord_
+0001:00007cf8+ BLASTER_DSP2xx_BeginRecord_
+0001:00007d7c+ BLASTER_DSP1xx_BeginRecord_
+0001:00007dbc  BLASTER_BeginBufferedRecord_
+0001:00007e58+ BLASTER_WriteMixer_
+0001:00007e74+ BLASTER_ReadMixer_
+0001:00007e90  BLASTER_GetVoiceVolume_
+0001:00007f34  BLASTER_SetVoiceVolume_
+0001:00007fe0  BLASTER_GetMidiVolume_
+0001:00008084  BLASTER_SetMidiVolume_
+0001:00008130  BLASTER_CardHasMixer_
+0001:0000819c* BLASTER_SaveVoiceVolume_
+0001:00008220* BLASTER_RestoreVoiceVolume_
+0001:00008298  BLASTER_SaveMidiVolume_
+0001:0000831c  BLASTER_RestoreMidiVolume_
+0001:00008394  BLASTER_GetEnv_
+0001:0000857c  BLASTER_SetCardSettings_
+0001:00008628  BLASTER_GetCardSettings_
+0001:00008678  BLASTER_GetCardInfo_
+0001:000086e4* BLASTER_SetCallBack_
+0001:000086f0+ BLASTER_UnlockMemory_
+0001:000088a8+ BLASTER_LockMemory_
+0001:00008b54  BLASTER_SetupWaveBlaster_
+0001:00008be4  BLASTER_ShutdownWaveBlaster_
+0001:00008c10  BLASTER_Init_
+0001:00008e80  BLASTER_Shutdown_
+0003:00003de4+ _BLASTER_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\pas16.c)
+0003:0001c09c+ _PAS_CallBack
+0003:0001c0a4+ _PAS_SoundPlaying
+0003:0001c0a8  _PAS_DMAChannel
+0001:00008ff0  PAS_ErrorString_
+0001:0000905c+ PAS_CheckForDriver_
+0001:000090e0+ PAS_GetStateTable_
+0001:00009134+ PAS_GetFunctionTable_
+0001:00009188+ PAS_GetCardSettings_
+0001:00009264+ PAS_EnableInterrupt_
+0001:00009308+ PAS_DisableInterrupt_
+0001:000093dc+ PAS_ServiceInterrupt_
+0001:000094cc* PAS_Write_
+0001:000094dc+ PAS_Read_
+0001:000094ec+ PAS_SetSampleRateTimer_
+0001:00009574+ PAS_SetSampleBufferCount_
+0001:00009600+ PAS_SetPlaybackRate_
+0001:00009668  PAS_GetPlaybackRate_
+0001:00009670  PAS_SetMixMode_
+0001:000096a0  PAS_StopPlayback_
+0001:00009708+ PAS_SetupDMABuffer_
+0001:0000977c  PAS_GetCurrentPos_
+0001:000097e8+ PAS_GetFilterSetting_
+0001:00009830+ PAS_BeginTransfer_
+0001:00009908  PAS_BeginBufferedPlayback_
+0001:00009984  PAS_BeginBufferedRecord_
+0001:000099fc+ PAS_CallMVFunction_
+0001:00009a5c  PAS_SetPCMVolume_
+0001:00009acc  PAS_GetPCMVolume_
+0001:00009b54  PAS_SetFMVolume_
+0001:00009bc0  PAS_GetFMVolume_
+0001:00009c34  PAS_GetCardInfo_
+0001:00009c8c* PAS_SetCallBack_
+0001:00009c94+ PAS_FindCard_
+0001:00009d74  PAS_SaveMusicVolume_
+0001:00009e6c  PAS_RestoreMusicVolume_
+0001:00009eb0* PAS_SaveState_
+0001:00009f04* PAS_RestoreState_
+0001:0000a0bc  PAS_Init_
+0001:0000a364  PAS_Shutdown_
+0001:0000a44c+ PAS_UnlockMemory_
+0001:0000a604+ PAS_LockMemory_
+0003:00003e1c+ _PAS_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\sndscape.c)
+0003:0001c100+ _SOUNDSCAPE_CallBack
+0003:0001c108+ _SOUNDSCAPE_SoundPlaying
+0001:0000a820+ _SOUNDSCAPE_Interrupts
+0001:0000a860+ _SOUNDSCAPE_SampleSize
+0001:0000a8bc  SOUNDSCAPE_ErrorString_
+0001:0000ac38* SOUNDSCAPE_SetPlaybackRate_
+0001:0000ac84  SOUNDSCAPE_GetPlaybackRate_
+0001:0000ac8c  SOUNDSCAPE_SetMixMode_
+0001:0000acac  SOUNDSCAPE_StopPlayback_
+0001:0000ad54  SOUNDSCAPE_GetCurrentPos_
+0001:0000ae24  SOUNDSCAPE_BeginBufferedPlayback_
+0001:0000aeec  SOUNDSCAPE_GetCardInfo_
+0001:0000af08* SOUNDSCAPE_SetCallBack_
+0001:0000b9e0  SOUNDSCAPE_GetMIDIPort_
+0001:0000b9f0  SOUNDSCAPE_Init_
+0001:0000bae8  SOUNDSCAPE_Shutdown_
+0003:00003e3c  _SOUNDSCAPE_DMAChannel
+0003:00003e40+ _SOUNDSCAPE_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\awe32.c)
+0001:0000bcd0  AWE32_ErrorString_
+0001:0000bd20  AWE32_NoteOff_
+0001:0000bd78  AWE32_NoteOn_
+0001:0000bdd0  AWE32_PolyAftertouch_
+0001:0000be08  AWE32_ChannelAftertouch_
+0001:0000be34  AWE32_ControlChange_
+0001:0000bec8  AWE32_ProgramChange_
+0001:0000bef4  AWE32_PitchBend_
+0001:0000c308  AWE32_Init_
+0001:0000c588  AWE32_Shutdown_
+0003:00003f70+ _AWE32_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\gus.c)
+0001:0000c66f  GUS_ErrorString_
+0001:0000c757+ D32DosMemAlloc_
+0001:0000c7be  GUS_Init_
+0001:0000c8dc  GUS_Shutdown_
+0001:0000c925  GUSWAVE_Shutdown_
+0003:00003f7c  _GUS_AuxError
+0003:00003f80  _GUS_ErrorCode
+0003:0001c224  _GUS_HoldBuffer
+0003:0001c22c  _GUS_MemConfig
+0003:0001c230+ _GUS_TotalMemory
+Module: audio_wf.lib(C:\PRG\AUDIO\source\user.c)
+0001:0000c9b0  USER_CheckParameter_
+0001:0000ca10  USER_GetText_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\ll_man.c)
+0001:0000ca80  LL_AddNode_
+0001:0000caa8  LL_RemoveNode_
+0001:0000cb08  LL_UnlockMemory_
+0001:0000cb1c  LL_LockMemory_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\midi.c)
+0003:0001c274  _MIDI_PatchMap
+0001:0000d074  MIDI_RerouteMidiChannel_
+0001:0000d088+ MIDI_AllNotesOff_
+0001:0000d16c  MIDI_SetUserChannelVolume_
+0001:0000d1a4  MIDI_ResetUserChannelVolume_
+0001:0000d200+ MIDI_Reset_
+0001:0000d2b8  MIDI_SetVolume_
+0001:0000d338  MIDI_GetVolume_
+0001:0000d364  MIDI_SetLoopFlag_
+0001:0000d36c  MIDI_ContinueSong_
+0001:0000d380  MIDI_PauseSong_
+0001:0000d39c  MIDI_SongPlaying_
+0001:0000d3a4  MIDI_SetMidiFuncs_
+0001:0000d3ac  MIDI_StopSong_
+0001:0000d418  MIDI_PlaySong_
+0001:0000d694  MIDI_GetPosition_
+0001:0000d6b8  MIDI_SetPosition_
+0001:0000d9d8+ MIDI_LoadTimbres_
+0001:0000daf4+ MIDI_UnlockMemory_
+0001:0000dbcc* MIDI_LockMemory_
+Module: ..\mact\mact386.lib(P:\LIBMACT\task_man.c)
+0001:0000ded0* TS_Shutdown_
+0001:0000df38  TS_ScheduleTask_
+0001:0000e080  TS_Terminate_
+0001:0000e0f0  TS_Dispatch_
+0001:0000e12c  TS_SetTaskRate_
+0003:00004034+ _TS_InInterrupt
+Module: audio_wf.lib(C:\PRG\AUDIO\source\al_midi.c)
+0001:0000e170+ AL_SendOutputToPort_
+0001:0000e1ac* AL_SendOutput_
+0001:0000ecf8+ AL_FlushCard_
+0001:0000eda0* AL_StereoOn_
+0001:0000ede4* AL_StereoOff_
+0001:0000ee24+ AL_Reset_
+0001:0000eec0* AL_ReserveVoice_
+0001:0000ef60* AL_ReleaseVoice_
+0001:0000efd0  AL_NoteOff_
+0001:0000f0cc  AL_NoteOn_
+0001:0000f198* AL_AllNotesOff_
+0001:0000f1d4  AL_ControlChange_
+0001:0000f2a8  AL_ProgramChange_
+0001:0000f2c4  AL_SetPitchBend_
+0001:0000f330  AL_DetectFM_
+0001:0000f414  AL_Shutdown_
+0001:0000f584  AL_Init_
+0001:0000f734  AL_RegisterTimbreBank_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\mpu401.c)
+0001:0000f7c0+ MPU_SendMidi_
+0001:0000f7f8  MPU_NoteOff_
+0001:0000f80c  MPU_NoteOn_
+0001:0000f820  MPU_PolyAftertouch_
+0001:0000f834  MPU_ControlChange_
+0001:0000f84c  MPU_ProgramChange_
+0001:0000f85c  MPU_ChannelAftertouch_
+0001:0000f86c  MPU_PitchBend_
+0001:0000f884+ MPU_SendCommand_
+0001:0000f8b4  MPU_Reset_
+0001:0000f8f8+ MPU_EnterUART_
+0001:0000f93c  MPU_Init_
+0001:0000f97c* MPU_UnlockMemory_
+0001:0000f9ac* MPU_LockMemory_
+0003:000046ec+ _MPU_BaseAddr
+0003:000046f0+ _MPU_Delay
+Module: audio_wf.lib(C:\PRG\AUDIO\source\gusmidi.c)
+0001:0000fa1d+ GUS_GetPatchMap_
+0001:0000fbff+ GUSMIDI_UnloadPatch_
+0001:0000fcb5+ GUSMIDI_LoadPatch_
+0001:0000fe39  GUSMIDI_ProgramChange_
+0001:0000fea3  GUSMIDI_NoteOn_
+0001:0000ff31  GUSMIDI_NoteOff_
+0001:0000ff62  GUSMIDI_ControlChange_
+0001:0000ff96  GUSMIDI_PitchBend_
+0001:0000ffca+ GUSMIDI_ReleasePatches_
+0001:0001000f  GUSMIDI_SetVolume_
+0001:00010080  GUSMIDI_GetVolume_
+0001:000100ac  GUSMIDI_Init_
+0001:000101d8  GUSMIDI_Shutdown_
+0003:00004754  _GUSMIDI_Installed
+Module: audio_wf.lib(C:\PRG\AUDIO\source\adlibfx.c)
+0001:00010228  ADLIBFX_ErrorString_
+0001:000102c8  ADLIBFX_Stop_
+0001:0001039c  ADLIBFX_SetVolume_
+0001:0001045c  ADLIBFX_SetTotalVolume_
+0001:00010488  ADLIBFX_GetTotalVolume_
+0001:00010490  ADLIBFX_VoiceAvailable_
+0001:000104a0  ADLIBFX_Play_
+0001:00010638  ADLIBFX_SoundPlaying_
+0001:0001065c  ADLIBFX_SetCallBack_
+0001:00010664  ADLIBFX_Init_
+0001:00010770  ADLIBFX_Shutdown_
+0003:00004770+ _ADLIBFX_Installed
+0003:00004774+ _ADLIBFX_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\pcfx.c)
+0001:00010858  PCFX_ErrorString_
+0001:000108ac  PCFX_Stop_
+0001:000109c8  PCFX_VoiceAvailable_
+0001:000109d8  PCFX_Play_
+0001:00010a5c  PCFX_SoundPlaying_
+0001:00010a80  PCFX_SetTotalVolume_
+0001:00010ac0  PCFX_GetTotalVolume_
+0001:00010acc+ PCFX_UseLookup_
+0001:00010b00  PCFX_SetCallBack_
+0001:00010b08  PCFX_Init_
+0001:00010bb4  PCFX_Shutdown_
+0001:00010bf4+ PCFX_UnlockMemory_
+0001:00010ccc+ PCFX_LockMemory_
+0003:00004790+ _PCFX_Installed
+0003:00004794+ _PCFX_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\guswave.c)
+0003:000208bc  _GUSWAVE_Voices
+0003:000047a0  _GUSWAVE_Installed
+0001:00010e8c  GUSWAVE_ErrorString_
+0001:00011194  GUSWAVE_VoicePlaying_
+0001:000111a4  GUSWAVE_VoicesPlaying_
+0001:00011200  GUSWAVE_Kill_
+0001:000112b0  GUSWAVE_KillAllVoices_
+0001:00011398  GUSWAVE_SetPitch_
+0001:0001140c  GUSWAVE_SetPan3D_
+0001:000114c8  GUSWAVE_SetVolume_
+0001:00011550  GUSWAVE_GetVolume_
+0001:0001164c  GUSWAVE_VoiceAvailable_
+0001:000116cc+ GUSWAVE_GetNextVOCBlock_
+0001:000118dc+ GUSWAVE_GetNextWAVBlock_
+0001:00011934+ GUSWAVE_GetNextDemandFeedBlock_
+0001:000119ac+ GUSWAVE_Play_
+0001:00011b10  GUSWAVE_PlayVOC_
+0001:00011c6c  GUSWAVE_PlayWAV_
+0001:00011e7c  GUSWAVE_StartDemandFeedPlayback_
+0001:00011f4c  GUSWAVE_SetReverseStereo_
+0001:00011f54  GUSWAVE_GetReverseStereo_
+0001:0001204c  GUSWAVE_SetCallBack_
+0001:00012054  GUSWAVE_Init_
+0003:000047b4+ _GUSWAVE_ErrorCode
+0003:000047b8+ _GUS_Silence
+Module: audio_wf.lib(C:\PRG\AUDIO\source\sndsrc.c)
+0003:00020c0c+ _SS_CallBack
+0003:00020c14+ _SS_SoundPlaying
+0001:000120f4  SS_ErrorString_
+0001:00012208  SS_StopPlayback_
+0001:00012254* SS_GetCurrentPos_
+0001:00012280  SS_BeginBufferedPlayback_
+0001:00012304* SS_GetPlaybackRate_
+0001:0001230c  SS_SetMixMode_
+0001:00012310* SS_SetPort_
+0001:00012360* SS_SetCallBack_
+0001:00012368+ SS_TestTimer_
+0001:00012370+ SS_TestSoundSource_
+0001:00012400+ SS_DetectSoundSource_
+0001:000124d4  SS_Init_
+0001:000125b0  SS_Shutdown_
+0001:000125e8+ SS_UnlockMemory_
+0001:000126ec+ SS_LockMemory_
+0003:000048d8+ _SS_ErrorCode
+Module: audio_wf.lib(C:\PRG\AUDIO\source\multivoc.c)
+0003:00029c60  _MV_MixDestination
+0003:00029c6c  _MV_HarshClipTable
+0003:00029c70  _MV_LeftVolume
+0003:00029c78+ _MV_MixBuffer
+0003:00029cc0  _MV_MixPosition
+0003:00029cc4  _MV_RightVolume
+0001:00012882  MV_ErrorString_
+0001:00013207  MV_VoicePlaying_
+0001:00013230  MV_KillAllVoices_
+0001:00013268  MV_Kill_
+0001:000132d9  MV_VoicesPlaying_
+0001:000133eb  MV_VoiceAvailable_
+0001:00013463  MV_SetPitch_
+0001:000134d0  MV_SetFrequency_
+0001:0001356f+ MV_SetVoiceVolume_
+0001:00013640  MV_SetPan_
+0001:0001367f  MV_Pan3D_
+0001:000136ea  MV_SetReverb_
+0001:00013729  MV_SetFastReverb_
+0001:00013753+ MV_SetMixMode_
+0001:00013886+ MV_StartPlayback_
+0001:00013a49+ MV_StopPlayback_
+0001:00013ac6  MV_StartRecording_
+0001:00013bc9  MV_StopRecord_
+0001:00013bff  MV_StartDemandFeedPlayback_
+0001:00013d12  MV_PlayRaw_
+0001:00013d3b  MV_PlayLoopedRaw_
+0001:00013e3d  MV_PlayWAV_
+0001:00013e64  MV_PlayWAV3D_
+0001:00013f0d  MV_PlayLoopedWAV_
+0001:0001414e  MV_PlayVOC3D_
+0001:000141f4  MV_PlayVOC_
+0001:0001421a  MV_PlayLoopedVOC_
+0001:000144d4  MV_SetVolume_
+0001:0001450a  MV_GetVolume_
+0001:00014510  MV_SetCallBack_
+0001:00014516  MV_SetReverseStereo_
+0001:0001451c  MV_GetReverseStereo_
+0001:00014522+ MV_TestPlayback_
+0001:00014608  MV_Init_
+0001:0001495a  MV_Shutdown_
+0001:00014ab4+ MV_UnlockMemory_
+0001:00014d05+ MV_LockMemory_
+0003:00004938  _MV_ErrorCode
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(cmain386)
+0001:00014fc3  __CMain
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(inirt386)
+0001:00015012  __InitRtns
+0001:0001505d  __FiniRtns
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(seg386)
+0000:00001234  __DOSseg__
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(crwd386)
+0003:0000494c  __psp
+0003:00004977  __osmajor
+0003:00004978  __osminor
+0003:0000496e  __Extender
+0003:0000496f  __ExtenderSubtype
+0003:00004970  __X32VM
+0003:00004950* __x386_stacklow
+0003:00004944  __LpCmdLine
+0003:00004948  __LpPgmName
+0003:0000493c  __dynend
+0003:00004940  __curbrk
+0003:00004950  __STACKLOW
+0003:00004954  __STACKTOP
+0003:00004958  __ASTACKSIZ
+0003:0000495c  __ASTACKPTR
+0003:00004960  __cbyte
+0003:00004964* __cbyte2
+0003:00004968  __child
+0003:00004971  __Envptr
+0003:00004975  __Envseg
+0003:0000496c  __no87
+0003:00004979  __FPE_handler
+0003:00004979  ___FPE_handler
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(error386)
+0001:000150ae  __doserror_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(vprintf)
+0001:000150c1  vprintf_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(exit)
+0001:000150d8+ __null_int23_exit_
+0001:000150d9  exit_
+0001:000150f1+ _exit_
+0003:00004980+ ___atexit
+0003:00004984+ ___int23_exit
+0003:00004988+ ___FPE_handler_exit
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strtok)
+0001:00015107  strtok_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(nrealloc)
+0001:0001519c* _nrealloc_
+0001:0001519c  realloc_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(initargv)
+0001:00015242  __Init_Argv_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(stinit)
+0003:00029cd8  ___OpenStreams
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(clock)
+0001:00015443  __clock_init_
+0001:0001544e  __clock_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(flush)
+0001:0001546f  __flush_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(flushall)
+0001:0001552e  flushall_
+0001:00015533  __flushall_
+Module: ..\mact\mact386.lib(P:\LIBMACT\tokenlib.c)
+0001:00015570* TOKEN_GetLineNumber_
+0001:0001559c  TOKEN_Reset_
+0001:000155f4* SkipToEOL_
+0001:0001561c+ TOKEN_CheckOverflow_
+0001:0001565c+ TOKEN_SkipWhiteSpace_
+0001:000156ec+ TOKEN_SkipNonToken_
+0001:0001575c+ TOKEN_TokenAvailable_
+0001:0001583c  TOKEN_CommentAvailable_
+0001:000158b0* TOKEN_UnGet_
+0001:000158e0+ TOKEN_Get_
+0001:00015994+ TOKEN_GetLine_
+0001:00015a60  TOKEN_GetRaw_
+0001:00015b14* TOKEN_GetSpecific_
+0001:00015b50* TOKEN_GetInteger_
+0001:00015b88* TOKEN_GetDouble_
+0001:00015bc0* TOKEN_LinesInFile_
+0001:00015c58+ TOKEN_New_
+0001:00015cc0  TOKEN_Free_
+0001:00015d00  TOKEN_Parse_
+0001:00015d90* TOKEN_Load_
+0003:00029d30  _token
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(sscanf)
+0001:00015de7+ vsscanf_
+0001:00015e0e  sscanf_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fltused)
+0000:00000000  _fltused_
+Module: d:\comp\WC10\.\lib386\noemu387.lib(386inite)
+0001:00015e31* __fini_387_emulator
+0001:00015e30  __init_387_emulator
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(_8087386)
+0003:00004994  __8087
+0003:00004995  __real87
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(__stos)
+0001:00015e40  __STOSB
+0001:00015e77  __STOSD
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(prtf)
+0001:00015ee3  __prtf_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(memalloc)
+0001:000168de  __MemAllocator
+0001:00016986  __MemFree
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(grownear)
+0001:00016ad0+ __FreeDPMIBlocks_
+0001:00016b2e  __ReAllocDPMIBlock_
+0001:00016ca5+ __LastFree_
+0001:00016e75  __ExpandDGROUP_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(nmemneed)
+0001:00017030  __nmemneed_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(heapmod)
+0003:00029db0  ___fheap_clean
+0003:00029db1  ___nheap_clean
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(istable)
+0003:0000314c  __IsTable
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(segread)
+0001:00017033  segread_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(intx386)
+0001:0001705b  int386x_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fputc)
+0001:00017074  fputc_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(ioalloc)
+0001:00017118  __ioalloc_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(isatt)
+0001:0001718f  isatty_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(seterrno)
+0001:000171ad* __set_EDOM_
+0001:000171b2  __set_errno_
+0001:000171be  __set_ERANGE_
+0001:000171c5* __set_EINVAL_
+0001:000171d5  __set_doserrno_
+0001:000171e1* __FPE_exception_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(dosret)
+0001:000171e8  _dosret0_
+0001:000171ef  _dosretax_
+0001:000171f4  __set_errno_dos_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(umaskval)
+0003:000049ac  ___umaskval
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(iomode)
+0001:0001725a  __IOMode_
+0001:000172af  __SetIOMode_
+0003:000049b0+ ___NFiles
+0003:000049b4+ ___init_mode
+0003:00004a04+ __iomode
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(lseek)
+0001:000172c4  lseek_
+0001:000172c4* _lseek_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(stack386)
+0001:00017305  stackavail_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(stk386)
+0001:00017329* __STK
+0001:00017316  __CHK
+0001:00017326* __GRO
+0001:00017347  __STKOVERFLOW_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(environ)
+0003:00004a1c  _environ
+0003:00004a20  ___env_mask
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strnicmp)
+0001:00017356  strnicmp_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(_clse)
+0001:000173ad  __close_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\dma.c)
+0001:000174f0  DMA_ErrorString_
+0001:00017538  DMA_VerifyChannel_
+0001:00017580  DMA_SetupTransfer_
+0001:00017688  DMA_EndTransfer_
+0001:000176bc  DMA_GetCurrentPos_
+0001:00017718* DMA_GetTransferCount_
+0003:00004a24+ _DMA_ErrorCode
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(chint386)
+0001:00017784  _chain_intr_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\dpmi.c)
+0001:000177a0* DPMI_GetRealModeVector_
+0001:000177e4* DPMI_SetRealModeVector_
+0001:00017820  DPMI_CallRealModeFunction_
+0001:00017884  DPMI_LockMemoryRegion_
+0001:00017888  DPMI_LockMemory_
+0001:000178e0  DPMI_UnlockMemoryRegion_
+0001:000178e4  DPMI_UnlockMemory_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\irq.c)
+0001:00017988* rmcallback_
+0001:00017a18  IRQ_SetVector_
+0001:00017c30  IRQ_RestoreVector_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(rewind)
+0001:00017cf8  rewind_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fgets)
+0001:00017d0f  fgets_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(cmp386)
+0001:00017d80  strcmp_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fopen)
+0001:00017e21+ __open_flags_
+0001:00017f9d+ _fsopen_
+0001:00017fb8  fopen_
+0001:0001802a* freopen_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fclose)
+0001:0001804e  fclose_
+0001:0001807d  __shutdown_stream_
+0001:0001809e+ __MkTmpFile_
+0001:00018107  __doclose_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strstr)
+0001:00018190  strstr_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strtol)
+0001:0001838b* strtoul_
+0001:00018395  strtol_
+Module: audio_wf.lib(midieng.c)
+0001:000183f4  ___midieng_code
+0001:000183fc  AWE32INITMIDI
+0001:00019bec  AWE32PROGRAMCHANGE
+0001:000184a4  AWE32REGW
+0001:0001850c  AWE32REGRW
+0001:00018574  AWE32REGDW
+0001:000185ec  AWE32REGRDW
+0001:00018660  ___awe32AllocGChannel
+0001:000192d4  AWE32NOTEOFF
+0001:000193f4  AWE32NOTEON
+0001:000198cc  AWE32CONTROLLER
+0001:00019da4  AWE32POLYKEYPRESSURE
+0001:00019dac  AWE32CHANNELPRESSURE
+0001:00019df4  AWE32PITCHBEND
+0001:00019fe0* AWE32SYSEX
+0001:0001a060  ___midieng_ecode
+Module: audio_wf.lib(embed.c)
+0003:00004ff8  ___embed_data
+0003:00004ffc  _awe32SPad1Obj
+0003:00005204  _awe32SPad2Obj
+0003:00005370  _awe32SPad3Obj
+0003:000058e4  _awe32SPad4Obj
+0003:00005a4c  _awe32SPad5Obj
+0003:00006018  _awe32SPad6Obj
+0003:00008a98  _awe32SPad7Obj
+0003:00009418  ___embed_edata
+Module: audio_wf.lib(sbkload.c)
+0001:0001a068* ___sbkload_code
+0001:0001a070  AWE32TOTALPATCHRAM
+0001:0001a084  AWE32DEFINEBANKSIZES
+0001:0001a144* AWE32RELEASEBANK
+0001:0001a1dc* AWE32RELEASEALLBANKS
+0001:0001a6c0* AWE32SETPRESETS
+0001:0001ad04* AWE32STREAMSAMPLE
+0001:0001ad6c* AWE32SFONTLOADREQUEST
+0001:0001aee4* AWE32WPLOADREQUEST
+0001:0001af90* AWE32WPLOADWAVE
+0001:0001b004* AWE32WPSTREAMWAVE
+0001:0001b0ac* AWE32WPBUILDSFONT
+0001:0001b234* __AWE32NOTEOFF
+0001:0001b2cc* __AWE32ISPLAYING
+0001:0001b374* ___sbkload_ecode
+Module: audio_wf.lib(midivar.c)
+0003:00009624  ___midivar_data
+0003:00009628  _awe32NumG
+0003:0000962a  _awe32BaseAddx
+0003:0000962c  _awe32DramSize
+0003:00009630  _awe32Scratch
+0003:000098f0  _awe32SFont
+0003:00009ae0  _awe32GChannel
+0003:00009d60  _awe32MIDIChannel
+0003:00009f60  _awe32SoundPad
+0003:00009f7c  ___midivar_edata
+Module: audio_wf.lib(hardware.c)
+0001:0001b37c* ___hardware_code
+0001:0001b384  AWE32DETECT
+0001:0001bc24  AWE32INITHARDWARE
+0001:0001bd6c  AWE32TERMINATE
+0001:0001bdd8* ___hardware_ecode
+Module: audio_wf.lib(nrpn.c)
+0001:0001bde0  ___nrpn_code
+0001:0001bde8  AWE32INITNRPN
+0001:0001c8d0  ___nrpn_ecode
+Module: audio_wf.lib(nrpnvar.c)
+0003:0000a3cc  ___nrpnvar_data
+0003:0000a3d0+ _awe32NRPNChannel
+0003:0000a9d0  ___nrpnvar_edata
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1error.c)
+0001:0001c92c  gf1_error_str_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1utils.c)
+0001:0001ca00  GetUltraCfg_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1init.c)
+0001:0001cc30+ gf1_initialize_
+0001:0001ccdc+ gf1_ramp_down_
+0001:0001ce88  gf1_load_os_
+0001:0001cf74  gf1_unload_os_
+0001:0001d16c+ reset_ultra_
+0003:00029e20* _old_gf1_service
+0003:00029e26* _old_midi_service
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1mem.c)
+0001:0001d4a0+ gf1_write_block_
+0001:0001d4d8  gf1_read_block_
+0001:0001d50c  gf1_mem_init_
+0001:0001d5c0  gf1_malloc_
+0001:0001d6f8  gf1_free_
+0001:0001d7dc  gf1_mem_avail_
+0001:0001d850* gf1_mem_largest_avail_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\gmtimbre.c)
+0003:0000a9ec  _ADLIB_TimbreBank
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strcpy)
+0001:0001d8e0  strcpy_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strcat)
+0001:0001d8ff  strcat_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1patch.c)
+0001:0001d940  gf1_get_patch_info_
+0001:0001da28  gf1_load_patch_
+0001:0001debc  gf1_unload_patch_
+0001:0001df48* gf1_detune_patch_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1note.c)
+0001:0001df60  gf1_note_init_
+0001:0001e448  gf1_midi_change_volume_
+0001:0001e4d0  gf1_channel_pitch_bend_
+0001:0001e5ac  gf1_midi_synth_volume_
+0001:0001e658  gf1_midi_set_vibrato_
+0001:0001ebc8+ gf1_calc_fc_
+0001:0001ec80+ gf1_midi_stop_voice_
+0001:0001edc4+ gf1_midi_status_voice_
+0001:0001ee64* gf1_midi_status_note_
+0001:0001eeb4+ gf1_midi_wait_voice_
+0001:0001efb0+ gf1_midi_stop_note_
+0001:0001f024  gf1_midi_note_on_
+0001:0001f6ac  gf1_midi_note_off_
+0001:0001fbb0  gf1_midi_channel_sustain_
+0001:000200cc  gf1_midi_silence_patch_notes_
+0001:000201dc  gf1_midi_patch_removed_
+0001:00020208  gf1_midi_change_program_
+0001:00020224  gf1_midi_set_balance_
+0001:000202d0* gf1_midi_all_sounds_off_
+0001:00020348+ gf1_midi_all_notes_off_
+0003:0000b5ec  _gf1_log_table
+0003:0000b61c+ _gf1_linear_volumes
+0003:00029e40+ _voice_status
+0003:0002a260+ _other_voices
+0003:0002a360+ _note_status
+0003:0002a3e0+ _channel_status
+0003:0002a620+ _gf1_m_volume
+0003:0002a624+ _vibrato_voice_count
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1midi.c)
+0001:000203a0  gf1_midi_pitch_bend_
+0001:00020488  gf1_midi_parameter_
+0003:0000b620+ _pbs_msb
+0003:0000b660+ _pbs_lsb
+0003:0000b6a0+ _rpn_msb
+0003:0000b6e0+ _rpn_lsb
+0003:0000b720+ _channel_volume
+0003:0000b760+ _channel_expression
+0003:0000b7a0* _channel_pan
+Module: audio_wf.lib(C:\PRG\AUDIO\source\debugio.c)
+0001:00020710* DB_SetXY_
+0001:00020724+ DB_PutChar_
+0001:000207fc+ DB_PrintString_
+0001:00020880  DB_PrintNum_
+0001:000208cc* DB_PrintUnsigned_
+0001:00020900  DB_printf_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\digital.c)
+0003:0002a630+ _dig_voice_status
+0001:00020a10  dig_init_
+0001:00020b4c+ dig_change_voice_
+0001:00020ca0+ gf1_restart_digital_
+0001:00020f8c  gf1_dig_set_vol_
+0001:00020fec  gf1_dig_set_pan_
+0001:0002110c  gf1_dig_set_freq_
+0001:00021150  gf1_stop_digital_
+0001:00021410+ gf1_start_digital_
+0001:0002151c* gf1_dig_set_dma_rate_
+0001:0002152c+ dig_dma_next_buffer_
+0001:00021b54+ gf1_play_next_buffer_
+0001:00021bc4  gf1_play_digital_
+Module: audio_wf.lib(C:\PRG\AUDIO\source\pitch.c)
+0001:00021da0  PITCH_GetScale_
+0001:00021e50  PITCH_UnlockMemory_
+0001:00021e74  PITCH_LockMemory_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(strncmp)
+0001:00021ec0  strncmp_
+Module: audio_wf.lib(.\source\mv_mix.ASM)
+0002:0000016d  MV_Mix8Bit1ChannelFast_
+0002:0000031a  MV_Mix16BitStereoFast_
+0002:00000000  MV_Mix8BitMonoFast_
+0002:000003db  MV_Mix16Bit1ChannelFast_
+0002:00000240  MV_Mix16BitMonoFast_
+0002:000000cc  MV_Mix8BitStereoFast_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(cinit)
+0001:00021eec  __CommonInit_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(___argc)
+0003:0002c1d4  ____Argc
+0003:0002c1d8  ____Argv
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(bits)
+0001:00021ef7  __setbits_
+0003:00003250  __Bits
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(nmsize)
+0001:00021f35  _nmsize_
+0001:00021f35* _msize_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(nexpand)
+0001:00021f3e  _nexpand_
+0001:00021f3e* _expand_
+0001:00021f76+ __HeapManager_expand_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(initfile)
+0001:00022168  __InitFiles_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(ioexit)
+0001:000221e0  __full_io_exit_
+0001:000221ec* fcloseall_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(intd386)
+0001:00022243  intdos_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(qwrit)
+0001:0002228f  __qwrite_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(atoi)
+0001:0002230b  atoi_
+Module: d:\comp\WC10\.\lib386\math387r.lib(strtod)
+0001:00022362  strtod_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(scnf)
+0001:0002250b  __scnf_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(setefg)
+0001:00023055  __setEFGfmt_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(chk8087)
+0001:00023079+ __init_8087_
+0001:000230aa* _fpreset_
+0001:000230b4  __chk8087_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(itoa)
+0001:00023119+ utoa_
+0001:00023163  itoa_
+0001:00023163* _itoa_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(noefgfmt)
+0003:0000bc94  ___EFG_printf
+0003:0000bc98  ___EFG_scanf
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(ltoa)
+0001:000231b5  ultoa_
+0001:000231fe  ltoa_
+0001:000231fe* _ltoa_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(minreal)
+0003:0002c1dc  ___minreal
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(heapen)
+0001:00023219* _heapenable_
+0003:0000bc9c  ___heap_enabled
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(sbrk386)
+0001:00023229* sbrk_
+0001:000232e8  __brk_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(amblksiz)
+0003:0000bca0  __amblksiz
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(intxa386)
+0001:000233aa  __int386x_
+0001:00023407* _DoINTR_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(chktty)
+0001:00023788  __chktty_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(xmsg)
+0001:000237b9* __exit_with_msg_
+0001:000237be  __fatal_runtime_error_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(setenvp)
+0001:000237db  __setenvp_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fseek)
+0001:000238f1  fseek_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fgetc)
+0001:000239ed  fgetc_
+0001:00023a76+ __filbuf_
+0001:00023aa5+ __fill_buffer_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(tolower)
+0001:00023b50  tolower_
+0001:00023b50* _tolower_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(allocfp)
+0001:00023b5e  __allocfp_
+0001:00023c06  __freefp_
+0001:00023c3f  __purgefp_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(gtpid)
+0001:00023c5d  getpid_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(ftell)
+0001:00023c63  ftell_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(remove)
+0001:00023c93  remove_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\globals.c)
+0003:0000bca4  _gf1_pstatus
+0003:0000bca8  _gf1_mix_control
+0003:0000bcaa  _gf1_status_register
+0003:0000bcac  _gf1_timer_control
+0003:0000bcae  _gf1_timer_data
+0003:0000bcb0  _gf1_irqdma_control
+0003:0000bcb2  _gf1_reg_control
+0003:0000bcb4  _gf1_midi_control
+0003:0000bcb6  _gf1_midi_data
+0003:0000bcb8  _gf1_page_register
+0003:0000bcba  _gf1_register_select
+0003:0000bcbc  _gf1_data_low
+0003:0000bcbe  _gf1_data_high
+0003:0000bcc0  _gf1_dram_io
+0003:0000bcc2  _gf1_dma_latch
+0003:0002c1e0  _gf1_voices
+0003:0002c1e2  _gf1_flags
+0003:0002c1e4  _gf1_semaphore
+0003:0002c1e6  _gf1_status
+0003:0002c1e8  _mixer_mask
+0003:0002c1e9  _gf1_channel_out
+0003:0002c1ea  _gf1_channel_in
+0003:0002c1eb  _midi_irq
+0003:0002c1ec  _gf1_irq
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(outp)
+0001:00023ca0  outp_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(inp)
+0001:00023cae  inp_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\os\dos32\watcom\os.c)
+0001:00023cc0  os_init_channel_
+0001:00023d4c  os_pgm_dma_
+0001:00023e70  os_stop_dma_
+0001:00023e98* os_dma_count_
+0001:00023f00  os_file_read_
+0001:00023f30  os_file_close_
+0001:00023f4c  os_file_seek_
+0001:00023f68  os_file_open_
+0001:00023f94+ os_setvect_
+0001:00023fa0+ os_getvect_
+0001:00023fac  os_set_irq_
+0001:00024044  os_unset_irq_
+0001:000240c8+ os_eoi_
+0003:0000bcea+ _os_irq_table
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1wisr.c)
+0001:00024100  gf1_irq_service_
+0001:0002417c  midi_irq_service_
+Module: audio_wf.lib(gf1init2.asm)
+0001:00024201  gf1_delay_
+0001:00024215  gf1_init_ports_
+Module: audio_wf.lib(gf1sem.asm)
+0001:00024260  gf1_init_semaphores_
+0001:00024273  gf1_enter1_
+0001:0002429a  gf1_leave_
+0001:0002427b* gf1_enter_
+0003:0000bd74* _num_sems
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1isr.c)
+0003:0000bd90  _visr
+0001:000242d0  gf1_isr_init_
+0001:0002437c  gf1_add_dma_handler_
+0001:000243b4  gf1_add_voice_handler_
+0001:000243ec  gf1_add_volume_handler_
+0001:00024424  gf1_add_timer_handler_
+0001:00024468  gf1_add_midi_recv_handler_
+0001:00024488* gf1_add_midi_xmit_handler_
+0001:000244a8  gf1_add_visr_
+0001:000244c8  process_midi_interrupt_
+0001:00024580  process_interrupt_
+0003:0002c220  _gf1_adlib_control
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(inpw)
+0001:00024815  inpw_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1detct.c)
+0001:00024820  gf1_detect_card_
+Module: audio_wf.lib(gf1ainit.asm)
+0003:0000c0f4* Gf1InitEnd
+0003:0000c0d0* Gf1InitStart
+0001:00024880  gf1_asm_init_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(outpw)
+0001:000248eb  outpw_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1dram.c)
+0001:00024900  gf1_peek_
+0001:0002497c  gf1_poke_
+0001:000249fc+ gf1_poke_block_
+0001:00024ae8  gf1_good_dram_
+Module: audio_wf.lib(gf1wmem.asm)
+0003:0000bdbc  _gf1_mem_init_data
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1dma.c)
+0001:00024cec  gf1_dma_init_
+0001:00024dfc  gf1_dram_xfer_
+0001:00025038  gf1_wait_dma_
+0001:000250bc  gf1_dma_ready_
+0001:000250d4  gf1_stop_dma_
+0003:0002c230+ _dma_parms
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1wave.c)
+0001:00025170  gf1_update_waveform_
+Module: audio_wf.lib(gf1wnote.asm)
+0003:0000bdc4  _gf1_note_init_data
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\voltab.c)
+0003:0000bdc8  _vol_table
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\timer.c)
+0001:000252c0  gf1_timer_init_
+0001:000252e4  gf1_enable_timer2_
+0001:000253a8* gf1_enable_timer1_
+0001:0002546c* gf1_disable_timer1_
+0001:000254d8  gf1_disable_timer2_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1scale.c)
+0003:0000be48  _gf1_scale_table
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1voice.c)
+0001:00025550  gf1_voice_init_
+0001:0002559c  gf1_allocate_voice_
+0001:000256f4  gf1_free_voice_
+0001:0002572c  gf1_adjust_priority_
+Module: audio_wf.lib(wdigital.asm)
+0003:0000c04c  _dig_init_data
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\gf1addr.c)
+0001:00025760  convert_to_16bit_
+0001:0002577c* make_physical_address_
+0001:000257d8  gf1_set_addr_regs_
+Module: audio_wf.lib(C:\PRG\NEWGF1\GF1NEW\divisor.c)
+0003:0000c050  _gf1_freq_divisor
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(memcpy)
+0001:00025870  memcpy_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(amodf386)
+0001:00025896* __ModF
+0001:00025926  __ZBuf2F
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(hugeval)
+0003:00003260  __HugeValue
+Module: d:\comp\WC10\.\lib386\math387r.lib(scale)
+0001:000259c2  _Scale_
+0001:00025a03  _Scale10V_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(fdfs386)
+0001:00025aea  __FDFS
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(efgfmt)
+0001:00025b36  _EFG_Format_
+Module: d:\comp\WC10\.\lib386\math387r.lib(cnvs2d)
+0001:00025c5b  __cnvs2d_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(save8087)
+0003:0000c078  ___Save8087
+0003:0000c07c  ___Rest8087
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(8087cw)
+0003:0000c080  __8087cw
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(ini87386)
+0001:00025c6a  __init_80x87
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(enterdb)
+0001:00025c91  __EnterWVIDEO_
+0003:0000c084+ ___WD_Present
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(tell)
+0001:00025cb7  tell_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(gtche)
+0001:00025cc8  getche_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(qread)
+0001:00025ce5  __qread_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(unlnk)
+0001:00025d04  unlink_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(io386)
+0001:00025d24  _dos_read_
+0001:00025d4e* _dos_write_
+Module: d:\comp\WC10\.\lib386\dos\clib3r.lib(file386)
+0001:00025d56  _dos_close_
+0001:00025d65* _dos_commit_
+0001:00025d75  _dos_open_
+Module: audio_wf.lib(gf1wdma.asm)
+0003:0000c088  _gf1_dma_init_data
+Module: audio_wf.lib(wtimer.asm)
+0003:0000c08a  _gf1_timer_init_data
+Module: audio_wf.lib(gf1wvoic.asm)
+0003:0000c08c  _gf1_voice_init_data
+Module: d:\comp\WC10\.\lib386\math387r.lib(i64ts386)
+0001:00025d84  __CmpBigInt
+0001:00025dbe  __Rnd2Int
+0001:00025e29  __Bin2String
+Module: d:\comp\WC10\.\lib386\math387r.lib(fpow10)
+0003:00003288  __BigPow10Table
+Module: d:\comp\WC10\.\lib386\math387r.lib(ftos)
+0001:00025f4a* _SetMaxPrec_
+0001:000260c5  _FtoS_
+Module: d:\comp\WC10\.\lib386\math387r.lib(nan_inf)
+0001:000262e9  __Nan_Inf_
+Module: d:\comp\WC10\.\lib386\math387r.lib(floor)
+0001:0002636d  floor_
+Module: d:\comp\WC10\.\lib386\math387r.lib(fchop)
+0001:000263aa  __CHP
+Module: d:\comp\WC10\.\lib386\math387r.lib(cvt)
+0001:000263c7  __cvt_
+Module: d:\comp\WC10\.\lib386\math387r.lib(modf387)
+0001:000265ae  modf_
+Module: d:\comp\WC10\.\lib386\math387r.lib(frexp)
+0001:000265c7+ frexp_
+
+
+                        +---------------------+
+                        |   Module Segments   |
+                        +---------------------+
+
+! = 32-bit segment
+c = initialized communal data
+
+Module          Segment               Class           Address         Size
+======          =======               =====           =======         ====
+
+D:\SOURCE\SETUP\TEST\test.c _TEXT     CODE           0001:00000010  ! 0000048f
+                CONST                 DATA           0003:00000004  ! 000000c4
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:000032d8  ! 00000000
+                _BSS                  BSS            0003:0000c100  ! 00000004
+D:\SOURCE\SETUP\TEST\config.c _TEXT   CODE           0001:000004a0  ! 000009b9
+                CONST                 DATA           0003:000000c8  ! 000007b1
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:000032d8  ! 0000046c
+                _BSS                  BSS            0003:0000c110  ! 00000058
+D:\SOURCE\SETUP\TEST\sounds.c _TEXT   CODE           0001:00000e60  ! 000001a8
+                CONST                 DATA           0003:0000087c  ! 0000000e
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003744  ! 00000000
+                _BSS                  BSS            0003:0000c170  ! 00000000
+P:\LIBMACT\keyboard.c _TEXT           CODE           0001:00001010  ! 000004ac
+                CONST                 DATA           0003:0000088c  ! 00000252
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003748  ! 0000033c
+                _BSS                  BSS            0003:0000c170  ! 00000195
+P:\LIBMACT\control.c _TEXT            CODE           0001:000014c0  ! 00001378
+                CONST                 DATA           0003:00000ae0  ! 000001ca
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003a84  ! 00000018
+                _BSS                  BSS            0003:0000c310  ! 000001f4
+printf          _TEXT                 CODE           0001:00002838  ! 00000022
+                CONST                 DATA           0003:00000cac  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003a9c  ! 00000000
+                _BSS                  BSS            0003:0000c504  ! 00000000
+P:\LIBMACT\file_lib.c _TEXT           CODE           0001:00002860  ! 000007ae
+                CONST                 DATA           0003:00000cac  ! 000001a2
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003a9c  ! 00000058
+                _BSS                  BSS            0003:0000c510  ! 00000000
+C:\PRG\AUDIO\source\music.c _TEXT     CODE           0001:00003010  ! 00000811
+                CONST                 DATA           0003:00000e50  ! 00000133
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003af4  ! 0000000c
+                _BSS                  BSS            0003:0000c510  ! 00000040
+C:\PRG\AUDIO\source\fx_man.c _TEXT    CODE           0001:00003830  ! 00001728
+                CONST                 DATA           0003:00000f84  ! 000000bb
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003b00  ! 00000008
+                _BSS                  BSS            0003:0000c550  ! 00000004
+cstrt386        _TEXT                 CODE           0001:00004f58  ! 000002d7
+                _DATA                 DATA           0003:00003b08  ! 00000008
+                BEGTEXT               CODE           0001:00000000  ! 00000010
+                _NULL                 BEGDATA        0003:00000000  ! 00000004
+                _AFTERNULL            BEGDATA        0003:00000004  ! 00000000
+                CONST                 DATA           0003:00001040  ! 00000000
+                TIB                   DATA           0003:0000c094  ! 00000000
+                TI                    DATA           0003:0000c094  ! 00000000
+                TIE                   DATA           0003:0000c094  ! 00000000
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c094  ! 00000000
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0c4  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+                DATA                  DATA           0003:0000c0d0  ! 00000000
+                _BSS                  BSS            0003:0000c554  ! 00000000
+                STACK                 STACK          0003:0002c3f0  ! 00001000
+find386         _TEXT                 CODE           0001:00005230  ! 00000082
+                _DATA                 DATA           0003:00003b10  ! 00000000
+P:\LIBMACT\util_lib.c _TEXT           CODE           0001:000052c0  ! 00000389
+                CONST                 DATA           0003:00001040  ! 0000008a
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003b10  ! 00000004
+                _BSS                  BSS            0003:0000c560  ! 0000001c
+argcv386        _TEXT                 CODE           0001:0000564a  ! 00000000
+                _DATA                 DATA           0003:00003b14  ! 00000008
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c094  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0c4  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+stricmp         _TEXT                 CODE           0001:0000564a  ! 00000039
+                CONST                 DATA           0003:000010cc  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003b1c  ! 00000000
+                _BSS                  BSS            0003:0000c57c  ! 00000000
+iob             _TEXT                 CODE           0001:00005683  ! 00000000
+                CONST                 DATA           0003:000010cc  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003b1c  ! 00000211
+                _BSS                  BSS            0003:0000c57c  ! 00000004
+clockxib        _TEXT                 CODE           0001:00005684  ! 00000005
+                _DATA                 DATA           0003:00003d2e  ! 00000000
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c09a  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0c4  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+fflush          _TEXT                 CODE           0001:00005689  ! 00000010
+                CONST                 DATA           0003:000010cc  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d30  ! 00000000
+                _BSS                  BSS            0003:0000c580  ! 00000000
+P:\LIBMACT\scriplib.c _TEXT           CODE           0001:000056a0  ! 00000ed9
+                CONST                 DATA           0003:000010cc  ! 0000046f
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d30  ! 00000004
+                _BSS                  BSS            0003:0000c580  ! 00000050
+set386          _TEXT                 CODE           0001:00006580  ! 00000018
+                _DATA                 DATA           0003:00003d34  ! 00000000
+sprintf         _TEXT                 CODE           0001:00006598  ! 00000043
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d34  ! 00000000
+                _BSS                  BSS            0003:0000c5d0  ! 00000000
+nmalloc         _TEXT                 CODE           0001:000065db  ! 000000e3
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d34  ! 0000000c
+                _BSS                  BSS            0003:0000c5d0  ! 00000000
+nfree           _TEXT                 CODE           0001:000066be  ! 0000005e
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d40  ! 00000000
+                _BSS                  BSS            0003:0000c5d0  ! 00000000
+P:\LIBMACT\vidmsdos.c _TEXT           CODE           0001:00006720  ! 000002c5
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d40  ! 00000000
+                _BSS                  BSS            0003:0000c5d0  ! 0000fa28
+d_getvec        _TEXT                 CODE           0001:000069e5  ! 00000034
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d40  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000000
+d_setvec        _TEXT                 CODE           0001:00006a19  ! 0000002b
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d40  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000000
+joystick.ASM    _TEXT                 CODE           0001:00006a44  ! 00000063
+                _DATA                 DATA           0003:00003d40  ! 00000008
+atol            _TEXT                 CODE           0001:00006aa7  ! 00000057
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d48  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000000
+int386          _TEXT                 CODE           0001:00006afe  ! 0000001b
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d48  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000000
+fprtf           _TEXT                 CODE           0001:00006b19  ! 00000096
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d48  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000000
+open            _TEXT                 CODE           0001:00006baf  ! 0000024e
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d48  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000000
+errno           _TEXT                 CODE           0001:00006dfd  ! 0000000c
+                CONST                 DATA           0003:0000153c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d48  ! 00000000
+                _BSS                  BSS            0003:0001bff8  ! 00000008
+strerror        _TEXT                 CODE           0001:00006e09  ! 00000017
+                CONST                 DATA           0003:0000153c  ! 0000013d
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d48  ! 00000044
+                _BSS                  BSS            0003:0001c000  ! 00000000
+accss           _TEXT                 CODE           0001:00006e20  ! 0000003b
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+filelen         _TEXT                 CODE           0001:00006e5b  ! 0000003d
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+read            _TEXT                 CODE           0001:00006e98  ! 00000113
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+write           _TEXT                 CODE           0001:00006fab  ! 000001d1
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+getenv          _TEXT                 CODE           0001:0000717c  ! 0000005a
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+toupper         _TEXT                 CODE           0001:000071d6  ! 0000000e
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+chdir           _TEXT                 CODE           0001:000071e4  ! 0000001f
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+drive386        _TEXT                 CODE           0001:00007204  ! 00000028
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+close           _TEXT                 CODE           0001:0000722c  ! 00000005
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+vsprintf        _TEXT                 CODE           0001:00007231  ! 00000028
+                CONST                 DATA           0003:0000167c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 00000000
+                _BSS                  BSS            0003:0001c000  ! 00000000
+C:\PRG\AUDIO\source\blaster.c _TEXT   CODE           0001:00007260  ! 00001d11
+                CONST                 DATA           0003:0000167c  ! 000003e7
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003d8c  ! 0000005c
+                _BSS                  BSS            0003:0001c000  ! 00000044
+C:\PRG\AUDIO\source\pas16.c _TEXT     CODE           0001:00008f80  ! 00001892
+                CONST                 DATA           0003:00001a64  ! 00000172
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003de8  ! 00000038
+                _BSS                  BSS            0003:0001c050  ! 00000068
+C:\PRG\AUDIO\source\sndscape.c _TEXT  CODE           0001:0000a820  ! 00001486
+                CONST                 DATA           0003:00001bd8  ! 000004e1
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003e20  ! 00000024
+                _BSS                  BSS            0003:0001c0c0  ! 0000005c
+C:\PRG\AUDIO\source\awe32.c _TEXT     CODE           0001:0000bcb0  ! 000009bf
+                CONST                 DATA           0003:000020bc  ! 0000009a
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003e44  ! 00000130
+                _BSS                  BSS            0003:0001c11c  ! 00000106
+C:\PRG\AUDIO\source\gus.c _TEXT       CODE           0001:0000c66f  ! 00000338
+                CONST                 DATA           0003:00002158  ! 000000e2
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003f74  ! 00000010
+                _BSS                  BSS            0003:0001c224  ! 00000010
+C:\PRG\AUDIO\source\user.c _TEXT      CODE           0001:0000c9b0  ! 000000c3
+                CONST                 DATA           0003:0000223c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003f84  ! 00000000
+                _BSS                  BSS            0003:0001c234  ! 00000000
+C:\PRG\AUDIO\source\ll_man.c _TEXT    CODE           0001:0000ca80  ! 000000b9
+                CONST                 DATA           0003:0000223c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003f84  ! 00000000
+                _BSS                  BSS            0003:0001c234  ! 00000000
+C:\PRG\AUDIO\source\midi.c _TEXT      CODE           0001:0000cb40  ! 00001190
+                CONST                 DATA           0003:0000223c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00003f84  ! 000000a0
+                _BSS                  BSS            0003:0001c234  ! 000000d4
+P:\LIBMACT\task_man.c _TEXT           CODE           0001:0000dcd0  ! 00000493
+                CONST                 DATA           0003:0000223c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004024  ! 00000014
+                _BSS                  BSS            0003:0001c310  ! 0000002a
+C:\PRG\AUDIO\source\al_midi.c _TEXT   CODE           0001:0000e170  ! 00001642
+                CONST                 DATA           0003:0000223c  ! 00000005
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004038  ! 000006b4
+                _BSS                  BSS            0003:0001c33c  ! 00000804
+C:\PRG\AUDIO\source\mpu401.c _TEXT    CODE           0001:0000f7c0  ! 0000025d
+                CONST                 DATA           0003:00002244  ! 00000009
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:000046ec  ! 00000008
+                _BSS                  BSS            0003:0001cb40  ! 00000000
+C:\PRG\AUDIO\source\gusmidi.c _TEXT   CODE           0001:0000fa1d  ! 000007ee
+                CONST                 DATA           0003:00002250  ! 00000032
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:000046f4  ! 00000064
+                _BSS                  BSS            0003:0001cb40  ! 00003a50
+C:\PRG\AUDIO\source\adlibfx.c _TEXT   CODE           0001:00010210  ! 0000062e
+                CONST                 DATA           0003:00002284  ! 00000095
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004758  ! 00000020
+                _BSS                  BSS            0003:00020590  ! 00000014
+C:\PRG\AUDIO\source\pcfx.c _TEXT      CODE           0001:00010840  ! 0000059b
+                CONST                 DATA           0003:0000231c  ! 00000086
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004778  ! 00000020
+                _BSS                  BSS            0003:000205a4  ! 00000210
+C:\PRG\AUDIO\source\guswave.c _TEXT   CODE           0001:00010de0  ! 000012fb
+                CONST                 DATA           0003:000023a4  ! 00000391
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004798  ! 00000120
+                _BSS                  BSS            0003:000207b4  ! 00000450
+C:\PRG\AUDIO\source\sndsrc.c _TEXT    CODE           0001:000120e0  ! 0000074e
+                CONST                 DATA           0003:00002738  ! 0000009c
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:000048b8  ! 00000024
+                _BSS                  BSS            0003:00020c04  ! 0000001c
+C:\PRG\AUDIO\source\multivoc.c _TEXT  CODE           0001:0001282e  ! 00002795
+                CONST                 DATA           0003:000027d4  ! 000002df
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:000048dc  ! 00000060
+                _BSS                  BSS            0003:00020c20  ! 000090b8
+cmain386        _TEXT                 CODE           0001:00014fc3  ! 0000004f
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:0000493c  ! 00000000
+                _BSS                  BSS            0003:00029cd8  ! 00000000
+inirt386        _TEXT                 CODE           0001:00015012  ! 0000009a
+                _DATA                 DATA           0003:0000493c  ! 00000000
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0a0  ! 00000000
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0c4  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+seg386          _TEXT                 CODE           0001:000150ac  ! 00000000
+                _DATA                 DATA           0003:0000493c  ! 00000000
+crwd386         _TEXT                 CODE           0001:000150ac  ! 00000001
+                _DATA                 DATA           0003:0000493c  ! 00000041
+error386        _TEXT                 CODE           0001:000150ae  ! 00000013
+                _DATA                 DATA           0003:0000497e  ! 00000000
+vprintf         _TEXT                 CODE           0001:000150c1  ! 00000017
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004980  ! 00000000
+                _BSS                  BSS            0003:00029cd8  ! 00000000
+exit            _TEXT                 CODE           0001:000150d8  ! 0000002f
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004980  ! 0000000c
+                _BSS                  BSS            0003:00029cd8  ! 00000000
+strtok          _TEXT                 CODE           0001:00015107  ! 00000095
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:0000498c  ! 00000004
+                _BSS                  BSS            0003:00029cd8  ! 00000000
+nrealloc        _TEXT                 CODE           0001:0001519c  ! 000000a6
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000000
+                _BSS                  BSS            0003:00029cd8  ! 00000000
+initargv        _TEXT                 CODE           0001:00015242  ! 000001a6
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000000
+                _BSS                  BSS            0003:00029cd8  ! 00000000
+stinit          _TEXT                 CODE           0001:000153e8  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000000
+                _BSS                  BSS            0003:00029cd8  ! 00000004
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0a0  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0c4  ! 00000006
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+clock           _TEXT                 CODE           0001:000153e8  ! 00000087
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000000
+                _BSS                  BSS            0003:00029cdc  ! 00000004
+flush           _TEXT                 CODE           0001:0001546f  ! 000000bf
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000000
+                _BSS                  BSS            0003:00029ce0  ! 00000000
+flushall        _TEXT                 CODE           0001:0001552e  ! 00000034
+                CONST                 DATA           0003:00002ab4  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000000
+                _BSS                  BSS            0003:00029ce0  ! 00000000
+P:\LIBMACT\tokenlib.c _TEXT           CODE           0001:00015570  ! 0000084a
+                CONST                 DATA           0003:00002ab4  ! 00000397
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004990  ! 00000004
+                _BSS                  BSS            0003:00029ce0  ! 000000d0
+sscanf          _TEXT                 CODE           0001:00015dba  ! 00000075
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004994  ! 00000000
+                _BSS                  BSS            0003:00029db0  ! 00000000
+fltused         _TEXT                 CODE           0001:00015e30  ! 00000000
+                _DATA                 DATA           0003:00004994  ! 00000000
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0a6  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0ca  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+386inite        XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0ac  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0ca  ! 00000006
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+                _TEXT                 CODE           0001:00015e30  ! 00000002
+_8087386        _TEXT                 CODE           0001:00015e32  ! 00000000
+                _DATA                 DATA           0003:00004994  ! 00000002
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0b2  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0d0  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+__stos          _TEXT                 CODE           0001:00015e40  ! 000000a3
+                _DATA                 DATA           0003:00004996  ! 00000000
+prtf            _TEXT                 CODE           0001:00015ee3  ! 000009fa
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db0  ! 00000000
+memalloc        _TEXT                 CODE           0001:000168de  ! 000001b3
+                _DATA                 DATA           0003:00004998  ! 00000000
+grownear        _TEXT                 CODE           0001:00016a91  ! 0000059f
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db0  ! 00000000
+nmemneed        _TEXT                 CODE           0001:00017030  ! 00000003
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db0  ! 00000000
+heapmod         _TEXT                 CODE           0001:00017033  ! 00000000
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db0  ! 00000002
+istable         _TEXT                 CODE           0001:00017033  ! 00000000
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:0000314c  ! 00000101
+                _DATA                 DATA           0003:00004998  ! 00000000
+segread         _TEXT                 CODE           0001:00017033  ! 00000028
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+intx386         _TEXT                 CODE           0001:0001705b  ! 00000019
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+fputc           _TEXT                 CODE           0001:00017074  ! 000000a4
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+ioalloc         _TEXT                 CODE           0001:00017118  ! 00000077
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+isatt           _TEXT                 CODE           0001:0001718f  ! 0000001e
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+seterrno        _TEXT                 CODE           0001:000171ad  ! 0000003b
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+dosret          _TEXT                 CODE           0001:000171e8  ! 00000072
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004998  ! 00000014
+                _BSS                  BSS            0003:00029db4  ! 00000000
+umaskval        _TEXT                 CODE           0001:0001725a  ! 00000000
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:000049ac  ! 00000004
+iomode          _TEXT                 CODE           0001:0001725a  ! 0000006a
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:000049b0  ! 00000058
+                _BSS                  BSS            0003:00029db4  ! 00000000
+lseek           _TEXT                 CODE           0001:000172c4  ! 00000041
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a08  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+stack386        _TEXT                 CODE           0001:00017305  ! 00000009
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a08  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+stk386          _TEXT                 CODE           0001:0001730e  ! 00000048
+                _DATA                 DATA           0003:00004a08  ! 00000014
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0b8  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0d0  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+environ         _TEXT                 CODE           0001:00017356  ! 00000000
+                _DATA                 DATA           0003:00004a1c  ! 00000008
+                XIB                   DATA           0003:0000c094  ! 00000000
+                XI                    DATA           0003:0000c0be  ! 00000006
+                XIE                   DATA           0003:0000c0c4  ! 00000000
+                YIB                   DATA           0003:0000c0c4  ! 00000000
+                YI                    DATA           0003:0000c0d0  ! 00000000
+                YIE                   DATA           0003:0000c0d0  ! 00000000
+strnicmp        _TEXT                 CODE           0001:00017356  ! 00000057
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a24  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+_clse           _TEXT                 CODE           0001:000173ad  ! 00000032
+                CONST                 DATA           0003:00002e4c  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a24  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000000
+C:\PRG\AUDIO\source\dma.c _TEXT       CODE           0001:000173e0  ! 000003a3
+                CONST                 DATA           0003:00002e4c  ! 00000064
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a24  ! 00000004
+                _BSS                  BSS            0003:00029db4  ! 00000000
+chint386        _TEXT                 CODE           0001:00017784  ! 00000019
+                _DATA                 DATA           0003:00004a28  ! 00000000
+C:\PRG\AUDIO\source\dpmi.c _TEXT      CODE           0001:000177a0  ! 0000019a
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a28  ! 00000000
+                _BSS                  BSS            0003:00029db4  ! 00000028
+C:\PRG\AUDIO\source\irq.c _TEXT       CODE           0001:00017940  ! 000003b8
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a28  ! 00000040
+                _BSS                  BSS            0003:00029de0  ! 00000036
+rewind          _TEXT                 CODE           0001:00017cf8  ! 00000017
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a68  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+fgets           _TEXT                 CODE           0001:00017d0f  ! 00000063
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a68  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+cmp386          _TEXT                 CODE           0001:00017d80  ! 000000a1
+                _DATA                 DATA           0003:00004a68  ! 00000000
+fopen           _TEXT                 CODE           0001:00017e21  ! 0000022d
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a68  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+fclose          _TEXT                 CODE           0001:0001804e  ! 00000142
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a68  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+strstr          _TEXT                 CODE           0001:00018190  ! 000000c2
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a68  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+strtol          _TEXT                 CODE           0001:00018252  ! 000001a0
+                CONST                 DATA           0003:00002eb0  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:00004a68  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+midieng.c       _TEXT                 CODE           0001:000183f4  ! 00001c74
+                _DATA                 DATA           0003:00004a68  ! 00000590
+embed.c         _DATA                 DATA           0003:00004ff8  ! 00004424
+sbkload.c       _TEXT                 CODE           0001:0001a068  ! 00001314
+                _DATA                 DATA           0003:0000941c  ! 00000208
+midivar.c       _DATA                 DATA           0003:00009624  ! 0000095c
+hardware.c      _TEXT                 CODE           0001:0001b37c  ! 00000a64
+                _DATA                 DATA           0003:00009f80  ! 00000208
+nrpn.c          _TEXT                 CODE           0001:0001bde0  ! 00000af8
+                _DATA                 DATA           0003:0000a188  ! 00000244
+nrpnvar.c       _DATA                 DATA           0003:0000a3cc  ! 00000608
+C:\PRG\NEWGF1\GF1NEW\gf1error.c _TEXT CODE           0001:0001c8e0  ! 00000115
+                CONST                 DATA           0003:00002eb0  ! 0000021a
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000a9d4  ! 00000000
+                _BSS                  BSS            0003:00029e18  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1utils.c _TEXT CODE           0001:0001ca00  ! 00000100
+                CONST                 DATA           0003:000030cc  ! 00000009
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000a9d4  ! 00000004
+                _BSS                  BSS            0003:00029e18  ! 00000004
+C:\PRG\NEWGF1\GF1NEW\gf1init.c _TEXT  CODE           0001:0001cb00  ! 00000992
+                CONST                 DATA           0003:000030d8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000a9d8  ! 00000014
+                _BSS                  BSS            0003:00029e20  ! 0000000c
+                gf1init11_DATA        FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1mem.c _TEXT   CODE           0001:0001d4a0  ! 00000436
+                CONST                 DATA           0003:000030d8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000a9ec  ! 00000000
+                _BSS                  BSS            0003:00029e30  ! 00000002
+                gf1mem11_DATA         FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\AUDIO\source\gmtimbre.c _TEXT  CODE           0001:0001d8e0  ! 00000000
+                CONST                 DATA           0003:000030d8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000a9ec  ! 00000c00
+                _BSS                  BSS            0003:00029e34  ! 00000000
+strcpy          _TEXT                 CODE           0001:0001d8e0  ! 0000001f
+                CONST                 DATA           0003:000030d8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b5ec  ! 00000000
+                _BSS                  BSS            0003:00029e34  ! 00000000
+strcat          _TEXT                 CODE           0001:0001d8ff  ! 00000037
+                CONST                 DATA           0003:000030d8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b5ec  ! 00000000
+                _BSS                  BSS            0003:00029e34  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1patch.c _TEXT CODE           0001:0001d940  ! 00000613
+                CONST                 DATA           0003:000030d8  ! 00000010
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b5ec  ! 00000000
+                _BSS                  BSS            0003:00029e40  ! 00000000
+                gf1patch11_DATA       FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1note.c _TEXT  CODE           0001:0001df60  ! 00002434
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b5ec  ! 00000031
+                _BSS                  BSS            0003:00029e40  ! 000007e6
+                gf1note11_DATA        FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1midi.c _TEXT  CODE           0001:000203a0  ! 0000036d
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b620  ! 000001c0
+                _BSS                  BSS            0003:0002a628  ! 00000000
+C:\PRG\AUDIO\source\debugio.c _TEXT   CODE           0001:00020710  ! 000002f9
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b7e0  ! 00000002
+                _BSS                  BSS            0003:0002a628  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\digital.c _TEXT  CODE           0001:00020a10  ! 00001385
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b7e4  ! 00000000
+                _BSS                  BSS            0003:0002a630  ! 00001ba4
+                digital11_DATA        FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\AUDIO\source\pitch.c _TEXT     CODE           0001:00021da0  ! 00000120
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000b7e4  ! 000004b0
+                _BSS                  BSS            0003:0002c1d4  ! 00000000
+strncmp         _TEXT                 CODE           0001:00021ec0  ! 00000029
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1d4  ! 00000000
+.\source\mv_mix.ASM _TEXT             CODE           0001:00021eec  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                TEXT                                 0002:00000000  ! 000004ba
+cinit           _TEXT                 CODE           0001:00021eec  ! 0000000b
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1d4  ! 00000000
+___argc         _TEXT                 CODE           0001:00021ef7  ! 00000000
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1d4  ! 00000008
+bits            _TEXT                 CODE           0001:00021ef7  ! 0000003e
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003250  ! 00000008
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+nmsize          _TEXT                 CODE           0001:00021f35  ! 00000009
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+nexpand         _TEXT                 CODE           0001:00021f3e  ! 0000022a
+                CONST                 DATA           0003:000030e8  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+initfile        _TEXT                 CODE           0001:00022168  ! 00000078
+                CONST                 DATA           0003:000030e8  ! 00000030
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+ioexit          _TEXT                 CODE           0001:000221e0  ! 00000063
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+intd386         _TEXT                 CODE           0001:00022243  ! 0000004c
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+qwrit           _TEXT                 CODE           0001:0002228f  ! 0000007c
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+atoi            _TEXT                 CODE           0001:0002230b  ! 00000057
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+strtod          _TEXT                 CODE           0001:00022362  ! 000001a9
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+scnf            _TEXT                 CODE           0001:0002250b  ! 00000b4a
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003258  ! 00000008
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+setefg          _TEXT                 CODE           0001:00023055  ! 0000001b
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+chk8087         _TEXT                 CODE           0001:00023070  ! 00000084
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+itoa            _TEXT                 CODE           0001:000230f4  ! 0000008a
+                CONST                 DATA           0003:00003118  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+noefgfmt        _TEXT                 CODE           0001:0002317e  ! 00000012
+                CONST                 DATA           0003:00003118  ! 00000024
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc94  ! 00000008
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+ltoa            _TEXT                 CODE           0001:00023190  ! 00000089
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc9c  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000000
+minreal         _TEXT                 CODE           0001:00023219  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc9c  ! 00000000
+                _BSS                  BSS            0003:0002c1dc  ! 00000004
+heapen          _TEXT                 CODE           0001:00023219  ! 00000010
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bc9c  ! 00000004
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+sbrk386         _TEXT                 CODE           0001:00023229  ! 00000181
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca0  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+amblksiz        _TEXT                 CODE           0001:000233aa  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca0  ! 00000004
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+intxa386        _TEXT                 CODE           0001:000233aa  ! 000003de
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+chktty          _TEXT                 CODE           0001:00023788  ! 00000031
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+xmsg            _TEXT                 CODE           0001:000237b9  ! 00000022
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+setenvp         _TEXT                 CODE           0001:000237db  ! 000000d4
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+fseek           _TEXT                 CODE           0001:000238af  ! 0000013e
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+fgetc           _TEXT                 CODE           0001:000239ed  ! 00000163
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+tolower         _TEXT                 CODE           0001:00023b50  ! 0000000e
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+allocfp         _TEXT                 CODE           0001:00023b5e  ! 000000ff
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+gtpid           _TEXT                 CODE           0001:00023c5d  ! 00000006
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+ftell           _TEXT                 CODE           0001:00023c63  ! 00000030
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+remove          _TEXT                 CODE           0001:00023c93  ! 00000005
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000000
+                _BSS                  BSS            0003:0002c1e0  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\globals.c _TEXT  CODE           0001:00023ca0  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bca4  ! 00000026
+                _BSS                  BSS            0003:0002c1e0  ! 0000000d
+outp            _TEXT                 CODE           0001:00023ca0  ! 0000000e
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bccc  ! 00000000
+                _BSS                  BSS            0003:0002c1f0  ! 00000000
+inp             _TEXT                 CODE           0001:00023cae  ! 00000008
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bccc  ! 00000000
+                _BSS                  BSS            0003:0002c1f0  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\os\dos32\watcom\os.c _TEXT CODE 0001:00023cc0  ! 00000433
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bcd8  ! 00000092
+                _BSS                  BSS            0003:0002c1f0  ! 00000022
+                os11_DATA             FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1wisr.c _TEXT  CODE           0001:00024100  ! 000000fa
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bd6c  ! 00000004
+                _BSS                  BSS            0003:0002c220  ! 00000000
+                gf1wisr11_DATA        FAR_DATA       0001:00026636  ! 00000000
+gf1init2.asm    _TEXT                 CODE           0001:000241fc  ! 00000063
+                _DATA                 DATA           0003:0000bd70  ! 00000004
+gf1sem.asm      _TEXT                 CODE           0001:00024260  ! 00000070
+                _DATA                 DATA           0003:0000bd74  ! 00000016
+C:\PRG\NEWGF1\GF1NEW\gf1isr.c _TEXT   CODE           0001:000242d0  ! 00000545
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bd8c  ! 00000030
+                _BSS                  BSS            0003:0002c220  ! 00000004
+                gf1isr11_DATA         FAR_DATA       0001:00026636  ! 00000000
+inpw            _TEXT                 CODE           0001:00024815  ! 00000009
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdbc  ! 00000000
+                _BSS                  BSS            0003:0002c224  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1detct.c _TEXT CODE           0001:00024820  ! 0000005f
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdbc  ! 00000000
+                _BSS                  BSS            0003:0002c230  ! 00000000
+                gf1detct11_DATA       FAR_DATA       0001:00026636  ! 00000000
+gf1ainit.asm    _TEXT                 CODE           0001:00024880  ! 0000006b
+                _DATA                 DATA           0003:0000bdbc  ! 00000000
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0d0  ! 00000000
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+outpw           _TEXT                 CODE           0001:000248eb  ! 0000000b
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdbc  ! 00000000
+                _BSS                  BSS            0003:0002c230  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1dram.c _TEXT  CODE           0001:00024900  ! 00000393
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdbc  ! 00000000
+                _BSS                  BSS            0003:0002c230  ! 00000000
+                gf1dram11_DATA        FAR_DATA       0001:00026636  ! 00000000
+gf1wmem.asm     _DATA                 DATA           0003:0000bdbc  ! 00000001
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0d0  ! 00000006
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1dma.c _TEXT   CODE           0001:00024ca0  ! 000004c9
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdc0  ! 00000004
+                _BSS                  BSS            0003:0002c230  ! 00000013
+                gf1dma11_DATA         FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1wave.c _TEXT  CODE           0001:00025170  ! 0000014d
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdc4  ! 00000000
+                _BSS                  BSS            0003:0002c250  ! 00000000
+                gf1wave11_DATA        FAR_DATA       0001:00026636  ! 00000000
+gf1wnote.asm    _DATA                 DATA           0003:0000bdc4  ! 00000001
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0d6  ! 00000006
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\voltab.c _TEXT   CODE           0001:000252c0  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000bdc8  ! 00000080
+C:\PRG\NEWGF1\GF1NEW\timer.c _TEXT    CODE           0001:000252c0  ! 00000282
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000be48  ! 00000000
+                _BSS                  BSS            0003:0002c250  ! 00000004
+                timer11_DATA          FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1scale.c _TEXT CODE           0001:00025550  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000be48  ! 00000200
+C:\PRG\NEWGF1\GF1NEW\gf1voice.c _TEXT CODE           0001:00025550  ! 0000020d
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000c048  ! 00000004
+                _BSS                  BSS            0003:0002c260  ! 00000184
+                gf1voice11_DATA       FAR_DATA       0001:00026636  ! 00000000
+wdigital.asm    _DATA                 DATA           0003:0000c04c  ! 00000001
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0dc  ! 00000006
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\gf1addr.c _TEXT  CODE           0001:00025760  ! 00000101
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000c050  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+                gf1addr11_DATA        FAR_DATA       0001:00026636  ! 00000000
+C:\PRG\NEWGF1\GF1NEW\divisor.c _TEXT  CODE           0001:00025870  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000c050  ! 00000026
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+                divisor11_DATA        FAR_DATA       0001:00026636  ! 00000000
+memcpy          _TEXT                 CODE           0001:00025870  ! 00000025
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000000
+                _DATA                 DATA           0003:0000c078  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+amodf386        _TEXT                 CODE           0001:00025896  ! 0000012c
+                _DATA                 DATA           0003:0000c078  ! 00000000
+hugeval         _TEXT                 CODE           0001:000259c2  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003260  ! 00000008
+                _DATA                 DATA           0003:0000c078  ! 00000000
+scale           _TEXT                 CODE           0001:000259c2  ! 00000128
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003268  ! 00000020
+                _DATA                 DATA           0003:0000c078  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+fdfs386         _TEXT                 CODE           0001:00025aea  ! 0000004c
+                _DATA                 DATA           0003:0000c078  ! 00000000
+efgfmt          _TEXT                 CODE           0001:00025b36  ! 00000125
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c078  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+cnvs2d          _TEXT                 CODE           0001:00025c5b  ! 0000000e
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c078  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+save8087        _TEXT                 CODE           0001:00025c69  ! 00000001
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c078  ! 00000008
+8087cw          _TEXT                 CODE           0001:00025c6a  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c080  ! 00000002
+ini87386        _TEXT                 CODE           0001:00025c6a  ! 00000027
+                _DATA                 DATA           0003:0000c082  ! 00000000
+enterdb         _TEXT                 CODE           0001:00025c91  ! 00000026
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c084  ! 00000001
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+tell            _TEXT                 CODE           0001:00025cb7  ! 00000011
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c088  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+gtche           _TEXT                 CODE           0001:00025cc8  ! 0000001d
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c088  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+qread           _TEXT                 CODE           0001:00025ce5  ! 0000001f
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c088  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+unlnk           _TEXT                 CODE           0001:00025d04  ! 0000001f
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000000
+                _DATA                 DATA           0003:0000c088  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+io386           _TEXT                 CODE           0001:00025d24  ! 00000031
+                _DATA                 DATA           0003:0000c088  ! 00000000
+file386         _TEXT                 CODE           0001:00025d56  ! 0000002e
+                _DATA                 DATA           0003:0000c088  ! 00000000
+gf1wdma.asm     _DATA                 DATA           0003:0000c088  ! 00000001
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0e2  ! 00000006
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+wtimer.asm      _DATA                 DATA           0003:0000c08a  ! 00000001
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0e8  ! 00000006
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+gf1wvoic.asm    _DATA                 DATA           0003:0000c08c  ! 00000001
+                _GF1INITS             DATA           0003:0000c0d0  ! 00000000
+                _GF1INIT              DATA           0003:0000c0ee  ! 00000006
+                _GF1INITE             DATA           0003:0000c0f4  ! 00000000
+i64ts386        _TEXT                 CODE           0001:00025d84  ! 000001c6
+                _DATA                 DATA           0003:0000c08e  ! 00000000
+fpow10          _TEXT                 CODE           0001:00025f4a  ! 00000000
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:00003288  ! 00000050
+                _DATA                 DATA           0003:0000c090  ! 00000000
+ftos            _TEXT                 CODE           0001:00025f4a  ! 0000039f
+                CONST                 DATA           0003:0000313c  ! 00000000
+                CONST2                DATA           0003:000032d8  ! 00000000
+                _DATA                 DATA           0003:0000c090  ! 00000004
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+nan_inf         _TEXT                 CODE           0001:000262e9  ! 00000084
+                CONST                 DATA           0003:0000313c  ! 00000008
+                CONST2                DATA           0003:000032d8  ! 00000000
+                _DATA                 DATA           0003:0000c094  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+floor           _TEXT                 CODE           0001:0002636d  ! 0000003c
+                CONST                 DATA           0003:00003144  ! 00000008
+                CONST2                DATA           0003:000032d8  ! 00000000
+                _DATA                 DATA           0003:0000c094  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+fchop           _TEXT                 CODE           0001:000263aa  ! 0000001d
+                _DATA                 DATA           0003:0000c094  ! 00000000
+cvt             _TEXT                 CODE           0001:000263c7  ! 000001e6
+                CONST                 DATA           0003:0000314c  ! 00000000
+                CONST2                DATA           0003:000032d8  ! 00000000
+                _DATA                 DATA           0003:0000c094  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+modf387         _TEXT                 CODE           0001:000265ae  ! 00000019
+                _DATA                 DATA           0003:0000c094  ! 00000000
+frexp           _TEXT                 CODE           0001:000265c7  ! 0000006f
+                CONST                 DATA           0003:0000314c  ! 00000000
+                CONST2                DATA           0003:000032d8  ! 00000000
+                _DATA                 DATA           0003:0000c094  ! 00000000
+                _BSS                  BSS            0003:0002c3f0  ! 00000000
+
+
+                        +----------------------+
+                        |   Imported Symbols   |
+                        +----------------------+
+
+Symbol                              Module
+======                              ======
+
+
+
+                        +--------------------+
+                        |   Libraries Used   |
+                        +--------------------+
+
+..\mact\mact386.lib
+audio_wf.lib
+d:\comp\WC10\.\lib386\dos\clib3r.lib
+d:\comp\WC10\.\lib386\math387r.lib
+d:\comp\WC10\.\lib386\noemu387.lib
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  7800 (30720.)
+Memory size:  0005a6e0 (370400.)
+Entry point address: 0001:00004f58

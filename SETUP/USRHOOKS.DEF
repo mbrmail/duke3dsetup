@@ -1,0 +1,4 @@
+//#line "usrhooks.c" 25
+extern int USRHOOKS_GetMem(void **ptr,unsigned long size);
+//#line "usrhooks.c" 48
+extern int USRHOOKS_FreeMem(void *ptr);

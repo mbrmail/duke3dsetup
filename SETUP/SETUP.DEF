@@ -1,0 +1,6 @@
+//#line "setup.c" 24
+extern void ShutDown(void );
+//#line "setup.c" 39
+extern void Startup(void );
+//#line "setup.c" 54
+extern int main(void);
